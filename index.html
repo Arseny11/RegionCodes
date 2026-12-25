@@ -7,24 +7,20 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <header>
+    <select id="country" aria-label="Country"></select>
+  </header>
+
   <main>
-    <h1>Plate region lookup</h1>
-
-    <label>Country
-      <select id="country"></select>
-    </label>
-
-    <label>Category
-      <select id="category"></select>
-    </label>
-
-    <label>Code
-      <input id="code" placeholder="e.g. 77" autocomplete="off">
-    </label>
+    <div class="plate" id="plate">
+      <div class="tabs" id="tabs"></div>
+      <input id="code" placeholder="00" autocomplete="off" inputmode="text" aria-label="Region code">
+    </div>
 
     <p id="result" aria-live="polite"></p>
     <p id="meta" class="meta"></p>
   </main>
+
   <script src="script.js"></script>
 </body>
 </html>

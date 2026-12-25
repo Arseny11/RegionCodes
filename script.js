@@ -1,11 +1,12 @@
 const countrySelect = document.getElementById("country");
-const categorySelect = document.getElementById("category");
+const tabsEl = document.getElementById("tabs");
 const codeInput = document.getElementById("code");
 const resultEl = document.getElementById("result");
 const metaEl = document.getElementById("meta");
 
 const cache = {};
 let current = null;
+let selectedCategoryId = null;
 
 async function fetchJSON(path) {
   const res = await fetch(path);
@@ -18,16 +19,6 @@ async function loadCountry(iso) {
   return cache[iso];
 }
 
-function fillSelect(select, items, getValue, getLabel) {
-  select.innerHTML = "";
-  for (const item of items) {
-    const opt = document.createElement("option");
-    opt.value = getValue(item);
-    opt.textContent = getLabel(item);
-    select.appendChild(opt);
-  }
-}
-
 function normalize(value) {
   return value.trim().toUpperCase();
 }
@@ -37,18 +28,41 @@ function stripZeros(value) {
   return stripped === "" && value !== "" ? "0" : stripped;
 }
 
+function getCategory() {
+  return current && current.categories.find(c => c.id === selectedCategoryId);
+}
+
+function applyColors() {
+  const cat = getCategory();
+  const root = document.documentElement.style;
+  root.setProperty("--plate-bg", (cat && cat.plateColor) || "#ffffff");
+  root.setProperty("--plate-fg", (cat && cat.textColor) || "#111111");
+}
+
+function renderTabs() {
+  tabsEl.innerHTML = "";
+  for (const cat of current.categories) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "tab" + (cat.id === selectedCategoryId ? " active" : "");
+    btn.textContent = cat.label;
+    btn.addEventListener("click", () => {
+      selectedCategoryId = cat.id;
+      renderTabs();
+      applyColors();
+      showResult();
+      codeInput.focus();
+    });
+    tabsEl.appendChild(btn);
+  }
+}
+
 function showResult() {
   resultEl.textContent = "";
+  metaEl.textContent = "";
   const raw = normalize(codeInput.value);
-
-  if (!current) return;
-  if (!raw) {
-    metaEl.textContent = "";
-    return;
-  }
-
-  const category = current.categories.find(c => c.id === categorySelect.value);
-  if (!category) return;
+  const category = getCategory();
+  if (!current || !category || !raw) return;
 
   const target = stripZeros(raw);
   const match = Object.entries(category.codes)
@@ -72,11 +86,13 @@ function showResult() {
 async function onCountryChange() {
   try {
     current = await loadCountry(countrySelect.value);
-    fillSelect(categorySelect, current.categories, c => c.id, c => c.label);
+    selectedCategoryId = current.categories[0].id;
+    renderTabs();
+    applyColors();
     showResult();
   } catch (err) {
     current = null;
-    categorySelect.innerHTML = "";
+    tabsEl.innerHTML = "";
     resultEl.textContent = err.message;
   }
 }
@@ -84,15 +100,21 @@ async function onCountryChange() {
 async function init() {
   try {
     const countries = await fetchJSON("data/index.json");
-    fillSelect(countrySelect, countries, c => c.iso, c => c.name);
+    countrySelect.innerHTML = "";
+    for (const c of countries) {
+      const opt = document.createElement("option");
+      opt.value = c.iso;
+      opt.textContent = c.name;
+      countrySelect.appendChild(opt);
+    }
     await onCountryChange();
+    codeInput.focus();
   } catch (err) {
     resultEl.textContent = err.message;
   }
 }
 
 countrySelect.addEventListener("change", onCountryChange);
-categorySelect.addEventListener("change", showResult);
 codeInput.addEventListener("input", showResult);
 
 init();

@@ -2,27 +2,36 @@
     "country": "Russia",
     "iso": "RU",
     "lastReviewed": "2026-12-25",
-    "sources": ["https://example.org/source-for-this-data"],
+    "sources": [],
     "categories": [
       {
         "id": "regular",
-        "label": "Regular plates",
+        "label": "Civilian",
         "description": "Standard civilian plates",
+        "plateColor": "#ffffff",
+        "textColor": "#111111",
         "codes": {
           "77": { "name": "Moscow", "notes": "Also 97, 99, 177, 197, 777" },
-          "78": { "name": "Saint Petersburg" }
+          "78": { "name": "Saint Petersburg" },
+          "50": { "name": "Moscow Oblast" }
         }
       },
       {
         "id": "diplomatic",
-        "label": "Diplomatic plates",
+        "label": "Diplomatic",
+        "description": "Diplomatic plates",
+        "plateColor": "#c8102e",
+        "textColor": "#ffffff",
         "codes": {
           "001": { "name": "Great Britain" }
         }
       },
       {
         "id": "black",
-        "label": "Black plates (military / special)",
+        "label": "Black plates",
+        "description": "Military and special plates",
+        "plateColor": "#000000",
+        "textColor": "#ffffff",
         "codes": {}
       }
     ]
