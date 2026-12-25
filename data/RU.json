@@ -1,0 +1,29 @@
+{
+    "country": "Russia",
+    "iso": "RU",
+    "lastReviewed": "2026-12-25",
+    "sources": ["https://example.org/source-for-this-data"],
+    "categories": [
+      {
+        "id": "regular",
+        "label": "Regular plates",
+        "description": "Standard civilian plates",
+        "codes": {
+          "77": { "name": "Moscow", "notes": "Also 97, 99, 177, 197, 777" },
+          "78": { "name": "Saint Petersburg" }
+        }
+      },
+      {
+        "id": "diplomatic",
+        "label": "Diplomatic plates",
+        "codes": {
+          "001": { "name": "Great Britain" }
+        }
+      },
+      {
+        "id": "black",
+        "label": "Black plates (military / special)",
+        "codes": {}
+      }
+    ]
+  }

@@ -9,12 +9,21 @@
 <body>
   <main>
     <h1>Plate region lookup</h1>
-    <select id="country">
-      <option value="RU">Russia</option>
-    </select>
-    <input id="code" placeholder="Enter region code, e.g. 77">
-    <button id="go">Search</button>
-    <p id="result"></p>
+
+    <label>Country
+      <select id="country"></select>
+    </label>
+
+    <label>Category
+      <select id="category"></select>
+    </label>
+
+    <label>Code
+      <input id="code" placeholder="e.g. 77" autocomplete="off">
+    </label>
+
+    <p id="result" aria-live="polite"></p>
+    <p id="meta" class="meta"></p>
   </main>
   <script src="script.js"></script>
 </body>
