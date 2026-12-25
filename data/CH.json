@@ -1,0 +1,789 @@
+{
+  "country": "Switzerland",
+  "iso": "CH",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Switzerland",
+    "https://commons.wikimedia.org/wiki/Category:Diplomatic_license_plates_in_Switzerland",
+    "https://www.fdfa.admin.ch/missions/mission-onu-geneve/en/home/manual-regime-privileges-and-immunities/introduction/manual-vehicles/registration.html"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "Two-letter canton code followed by up to six digits (ZH 123456)",
+      "plateColor": "#ffffff",
+      "textColor": "#111111",
+      "codes": {
+        "AG": {
+          "name": "Aargau"
+        },
+        "AI": {
+          "name": "Appenzell Innerrhoden"
+        },
+        "AR": {
+          "name": "Appenzell Ausserrhoden"
+        },
+        "BE": {
+          "name": "Bern"
+        },
+        "BL": {
+          "name": "Basel-Landschaft"
+        },
+        "BS": {
+          "name": "Basel-Stadt"
+        },
+        "FR": {
+          "name": "Fribourg"
+        },
+        "GE": {
+          "name": "Geneva"
+        },
+        "GL": {
+          "name": "Glarus"
+        },
+        "GR": {
+          "name": "Grisons (Graubünden)"
+        },
+        "JU": {
+          "name": "Jura"
+        },
+        "LU": {
+          "name": "Lucerne"
+        },
+        "NE": {
+          "name": "Neuchâtel"
+        },
+        "NW": {
+          "name": "Nidwalden"
+        },
+        "OW": {
+          "name": "Obwalden"
+        },
+        "SG": {
+          "name": "St. Gallen"
+        },
+        "SH": {
+          "name": "Schaffhausen"
+        },
+        "SO": {
+          "name": "Solothurn"
+        },
+        "SZ": {
+          "name": "Schwyz"
+        },
+        "TG": {
+          "name": "Thurgau"
+        },
+        "TI": {
+          "name": "Ticino"
+        },
+        "UR": {
+          "name": "Uri"
+        },
+        "VD": {
+          "name": "Vaud"
+        },
+        "VS": {
+          "name": "Valais"
+        },
+        "ZG": {
+          "name": "Zug"
+        },
+        "ZH": {
+          "name": "Zürich"
+        }
+      }
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic",
+      "description": "Embassies in Bern, green CD/CC/AT plates. The code after the dot is the country (CD GE 11·32 = France). Compiled from public sources: Switzerland does not publish an official list",
+      "plateColor": "#1d6b3a",
+      "textColor": "#ffffff",
+      "codes": {
+        "1": {
+          "name": "Vatican City"
+        },
+        "2": {
+          "name": "Canada"
+        },
+        "3": {
+          "name": "Sri Lanka"
+        },
+        "4": {
+          "name": "Australia"
+        },
+        "5": {
+          "name": "Iran"
+        },
+        "6": {
+          "name": "Spain"
+        },
+        "7": {
+          "name": "Israel"
+        },
+        "8": {
+          "name": "Kuwait"
+        },
+        "9": {
+          "name": "United States"
+        },
+        "10": {
+          "name": "Brazil"
+        },
+        "11": {
+          "name": "Mexico"
+        },
+        "12": {
+          "name": "Ireland"
+        },
+        "13": {
+          "name": "Japan"
+        },
+        "14": {
+          "name": "New Zealand"
+        },
+        "15": {
+          "name": "Liechtenstein"
+        },
+        "16": {
+          "name": "Monaco"
+        },
+        "17": {
+          "name": "South Africa"
+        },
+        "18": {
+          "name": "Egypt"
+        },
+        "19": {
+          "name": "Syria"
+        },
+        "20": {
+          "name": "Algeria"
+        },
+        "21": {
+          "name": "Argentina"
+        },
+        "22": {
+          "name": "Austria"
+        },
+        "23": {
+          "name": "Bolivia"
+        },
+        "24": {
+          "name": "Chile"
+        },
+        "25": {
+          "name": "Colombia"
+        },
+        "26": {
+          "name": "South Korea"
+        },
+        "27": {
+          "name": "Costa Rica"
+        },
+        "28": {
+          "name": "Ivory Coast"
+        },
+        "29": {
+          "name": "Cuba"
+        },
+        "30": {
+          "name": "Ecuador"
+        },
+        "31": {
+          "name": "Finland"
+        },
+        "32": {
+          "name": "France"
+        },
+        "33": {
+          "name": "Ghana"
+        },
+        "34": {
+          "name": "Guatemala"
+        },
+        "35": {
+          "name": "Haiti"
+        },
+        "36": {
+          "name": "India"
+        },
+        "37": {
+          "name": "Indonesia"
+        },
+        "38": {
+          "name": "Iraq"
+        },
+        "39": {
+          "name": "Italy"
+        },
+        "40": {
+          "name": "Lebanon"
+        },
+        "41": {
+          "name": "Panama"
+        },
+        "42": {
+          "name": "Peru"
+        },
+        "43": {
+          "name": "Philippines"
+        },
+        "44": {
+          "name": "Portugal"
+        },
+        "45": {
+          "name": "Tunisia"
+        },
+        "46": {
+          "name": "Turkey"
+        },
+        "47": {
+          "name": "Uruguay"
+        },
+        "48": {
+          "name": "Venezuela"
+        },
+        "49": {
+          "name": "Vietnam"
+        },
+        "50": {
+          "name": "Democratic Republic of the Congo"
+        },
+        "51": {
+          "name": "Germany"
+        },
+        "52": {
+          "name": "Nigeria"
+        },
+        "53": {
+          "name": "Pakistan"
+        },
+        "54": {
+          "name": "Bulgaria"
+        },
+        "55": {
+          "name": "China"
+        },
+        "56": {
+          "name": "Hungary"
+        },
+        "57": {
+          "name": "Poland"
+        },
+        "58": {
+          "name": "Romania"
+        },
+        "59": {
+          "name": "Serbia"
+        },
+        "60": {
+          "name": "Czech Republic"
+        },
+        "61": {
+          "name": "Saudi Arabia"
+        },
+        "62": {
+          "name": "Belgium"
+        },
+        "63": {
+          "name": "Denmark"
+        },
+        "64": {
+          "name": "Greece"
+        },
+        "65": {
+          "name": "Libya"
+        },
+        "66": {
+          "name": "Morocco"
+        },
+        "67": {
+          "name": "Norway"
+        },
+        "68": {
+          "name": "Netherlands"
+        },
+        "69": {
+          "name": "Sweden"
+        },
+        "70": {
+          "name": "Thailand"
+        },
+        "71": {
+          "name": "Jordan"
+        },
+        "72": {
+          "name": "United Kingdom"
+        },
+        "73": {
+          "name": "Russia"
+        },
+        "74": {
+          "name": "Luxembourg"
+        },
+        "75": {
+          "name": "Ethiopia"
+        },
+        "76": {
+          "name": "Dominican Republic"
+        },
+        "77": {
+          "name": "Paraguay"
+        },
+        "78": {
+          "name": "El Salvador"
+        },
+        "79": {
+          "name": "Taiwan"
+        },
+        "80": {
+          "name": "Jamaica"
+        },
+        "81": {
+          "name": "San Marino"
+        },
+        "82": {
+          "name": "Trinidad and Tobago"
+        },
+        "83": {
+          "name": "Yemen"
+        },
+        "84": {
+          "name": "Gabon"
+        },
+        "85": {
+          "name": "Malaysia"
+        },
+        "86": {
+          "name": "Liberia"
+        },
+        "87": {
+          "name": "Sudan"
+        },
+        "88": {
+          "name": "Mongolia"
+        },
+        "89": {
+          "name": "Malta"
+        },
+        "90": {
+          "name": "Belarus"
+        },
+        "91": {
+          "name": "Ukraine"
+        },
+        "92": {
+          "name": "Iceland"
+        },
+        "93": {
+          "name": "Republic of the Congo"
+        },
+        "94": {
+          "name": "Chad"
+        },
+        "95": {
+          "name": "Myanmar"
+        },
+        "96": {
+          "name": "Senegal"
+        },
+        "97": {
+          "name": "Nicaragua"
+        },
+        "98": {
+          "name": "Fiji"
+        },
+        "99": {
+          "name": "Honduras"
+        },
+        "100": {
+          "name": "Bangladesh"
+        },
+        "101": {
+          "name": "Cambodia"
+        },
+        "102": {
+          "name": "North Korea"
+        },
+        "103": {
+          "name": "Benin"
+        },
+        "104": {
+          "name": "Cyprus"
+        },
+        "105": {
+          "name": "Singapore"
+        },
+        "106": {
+          "name": "Central African Republic"
+        },
+        "107": {
+          "name": "Qatar"
+        },
+        "108": {
+          "name": "Oman"
+        },
+        "109": {
+          "name": "Cameroon"
+        },
+        "110": {
+          "name": "Madagascar"
+        },
+        "111": {
+          "name": "Kenya"
+        },
+        "112": {
+          "name": "Somalia"
+        },
+        "113": {
+          "name": "United Arab Emirates"
+        },
+        "114": {
+          "name": "Tanzania"
+        },
+        "115": {
+          "name": "Burundi"
+        },
+        "117": {
+          "name": "Nepal"
+        },
+        "118": {
+          "name": "Bahrain"
+        },
+        "119": {
+          "name": "Afghanistan"
+        },
+        "120": {
+          "name": "Rwanda"
+        },
+        "121": {
+          "name": "Bhutan"
+        },
+        "122": {
+          "name": "Guinea"
+        },
+        "123": {
+          "name": "Zimbabwe"
+        },
+        "124": {
+          "name": "Hong Kong"
+        },
+        "125": {
+          "name": "Albania"
+        },
+        "126": {
+          "name": "Brunei"
+        },
+        "127": {
+          "name": "Dominica"
+        },
+        "128": {
+          "name": "São Tomé and Príncipe"
+        },
+        "129": {
+          "name": "Equatorial Guinea"
+        },
+        "130": {
+          "name": "Belize"
+        },
+        "131": {
+          "name": "Mauritius"
+        },
+        "132": {
+          "name": "Kyrgyzstan"
+        },
+        "133": {
+          "name": "Slovenia"
+        },
+        "134": {
+          "name": "Croatia"
+        },
+        "135": {
+          "name": "Zambia"
+        },
+        "136": {
+          "name": "Bosnia and Herzegovina"
+        },
+        "137": {
+          "name": "Slovakia"
+        },
+        "138": {
+          "name": "Lithuania"
+        },
+        "139": {
+          "name": "Latvia"
+        },
+        "140": {
+          "name": "Jordan"
+        },
+        "141": {
+          "name": "Angola"
+        },
+        "142": {
+          "name": "North Macedonia"
+        },
+        "143": {
+          "name": "Gambia"
+        },
+        "144": {
+          "name": "Armenia"
+        },
+        "145": {
+          "name": "Estonia"
+        },
+        "146": {
+          "name": "Uganda"
+        },
+        "147": {
+          "name": "Kazakhstan"
+        },
+        "148": {
+          "name": "Eritrea"
+        },
+        "149": {
+          "name": "Georgia"
+        },
+        "150": {
+          "name": "Mauritania"
+        },
+        "151": {
+          "name": "Moldova"
+        },
+        "152": {
+          "name": "Azerbaijan"
+        },
+        "153": {
+          "name": "Lesotho"
+        },
+        "154": {
+          "name": "Barbados"
+        },
+        "155": {
+          "name": "Cape Verde"
+        },
+        "156": {
+          "name": "Mozambique"
+        },
+        "157": {
+          "name": "Andorra"
+        },
+        "158": {
+          "name": "Botswana"
+        },
+        "159": {
+          "name": "Mali"
+        },
+        "160": {
+          "name": "Uzbekistan"
+        },
+        "161": {
+          "name": "Burkina Faso"
+        },
+        "162": {
+          "name": "Namibia"
+        },
+        "163": {
+          "name": "Timor-Leste"
+        },
+        "164": {
+          "name": "Saint Kitts and Nevis"
+        },
+        "165": {
+          "name": "Eswatini"
+        },
+        "166": {
+          "name": "Djibouti"
+        },
+        "167": {
+          "name": "Maldives"
+        },
+        "168": {
+          "name": "Montenegro"
+        },
+        "169": {
+          "name": "Grenada"
+        },
+        "170": {
+          "name": "Niger"
+        },
+        "171": {
+          "name": "Tajikistan"
+        },
+        "173": {
+          "name": "Kosovo"
+        },
+        "174": {
+          "name": "Palestine"
+        },
+        "175": {
+          "name": "Togo"
+        },
+        "176": {
+          "name": "Comoros"
+        },
+        "177": {
+          "name": "Turkmenistan"
+        },
+        "179": {
+          "name": "Sierra Leone"
+        },
+        "181": {
+          "name": "South Sudan"
+        }
+      }
+    },
+    {
+      "id": "organizations",
+      "label": "International orgs",
+      "description": "Blue CD plates in Geneva for missions and international organizations; codes starting with 0 or 2. Codes 3xx (Conference on Disarmament) and 5xx (WTO) add 300/500 to the country code",
+      "plateColor": "#1b4f9c",
+      "textColor": "#ffffff",
+      "codes": {
+        "01": {
+          "name": "United Nations (UN)"
+        },
+        "02": {
+          "name": "International Labour Organization (ILO)"
+        },
+        "03": {
+          "name": "World Health Organization (WHO)"
+        },
+        "04": {
+          "name": "World Meteorological Organization (WMO)"
+        },
+        "05": {
+          "name": "International Telecommunication Union (ITU)"
+        },
+        "06": {
+          "name": "World Intellectual Property Organization (WIPO)"
+        },
+        "07": {
+          "name": "CERN"
+        },
+        "08": {
+          "name": "World Trade Organization (WTO)"
+        },
+        "09": {
+          "name": "European Free Trade Association (EFTA)"
+        },
+        "010": {
+          "name": "International Organization for Migration (IOM)"
+        },
+        "011": {
+          "name": "International Bureau of Education (IBE)"
+        },
+        "012": {
+          "name": "Inter-Parliamentary Union (IPU)"
+        },
+        "013": {
+          "name": "International Civil Defence Organisation (ICDO)"
+        },
+        "014": {
+          "name": "Association of Iron Ore Exporting Countries (APEF)"
+        },
+        "015": {
+          "name": "Universal Postal Union (UPU)"
+        },
+        "016": {
+          "name": "Intergovernmental Organisation for International Carriage by Rail (OTIF)"
+        },
+        "017": {
+          "name": "Asian Development Bank (ADB)"
+        },
+        "018": {
+          "name": "Independent Humanitarian Commission (IHC)"
+        },
+        "019": {
+          "name": "World Commission on Environment and Development (WCED)"
+        },
+        "020": {
+          "name": "Bank for International Settlements (BIS)"
+        },
+        "021": {
+          "name": "International Textiles and Clothing Bureau (ITCB)"
+        },
+        "022": {
+          "name": "South Centre"
+        },
+        "023": {
+          "name": "International Law Commission (ILC)"
+        },
+        "024": {
+          "name": "Agency for Technical Cooperation and Development (ACTED)"
+        },
+        "025": {
+          "name": "European Commission (EC)"
+        },
+        "026": {
+          "name": "International Committee of the Red Cross (ICRC)"
+        },
+        "030": {
+          "name": "International Federation of Red Cross and Red Crescent Societies (IFRC)"
+        },
+        "031": {
+          "name": "Advisory Centre on WTO Law (ACWL)"
+        },
+        "032": {
+          "name": "Organization for Security and Co-operation in Europe (OSCE)"
+        },
+        "035": {
+          "name": "Global Fund to Fight AIDS, Tuberculosis and Malaria (GFATM)"
+        },
+        "201": {
+          "name": "European Union (EU)"
+        },
+        "202": {
+          "name": "Organization of American States (OAS)"
+        },
+        "203": {
+          "name": "Central American Integration System (SICA)"
+        },
+        "204": {
+          "name": "Save the Children (SCI)"
+        },
+        "205": {
+          "name": "Arab Gulf Cooperation Council (AGC)"
+        },
+        "206": {
+          "name": "Organisation of African Unity (OAU)"
+        },
+        "207": {
+          "name": "Commonwealth"
+        },
+        "208": {
+          "name": "Arab League"
+        },
+        "209": {
+          "name": "African Telecommunications Organisation (ATO)"
+        },
+        "210": {
+          "name": "International Institute for Democracy and Electoral Assistance (IIDC)"
+        },
+        "211": {
+          "name": "Organisation of Islamic Cooperation (OIC)"
+        },
+        "212": {
+          "name": "Group of 15 (G-15)"
+        },
+        "213": {
+          "name": "International Organisation of La Francophonie (OIF)"
+        },
+        "214": {
+          "name": "World Bank"
+        },
+        "215": {
+          "name": "African, Caribbean and Pacific Group (ACP)"
+        },
+        "216": {
+          "name": "Macau at the WTO"
+        },
+        "217": {
+          "name": "Pacific Islands Forum (PIF)"
+        }
+      }
+    }
+  ]
+}

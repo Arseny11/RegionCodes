@@ -12,6 +12,10 @@
       "name": "Belarus"
     },
     {
+        "iso": "CH",
+        "name": "Switzerland"
+    },
+    {
       "iso": "KZ",
       "name": "Kazakhstan"
     },
