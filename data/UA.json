@@ -1,0 +1,415 @@
+{
+  "country": "Ukraine",
+  "iso": "UA",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Ukraine"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "Two-letter regional prefix (AB 1234 CD). Letters are Cyrillic look-alikes of Latin letters. Prefixes from 2004, 2013 and 2023 series are included",
+      "plateColor": "#ffffff",
+      "textColor": "#111111",
+      "codes": {
+        "AA, KA, KK, TT": {
+          "name": "Kyiv city"
+        },
+        "AB, KB, IM, PI": {
+          "name": "Vinnytsia Oblast"
+        },
+        "AC, KC, CM, TC": {
+          "name": "Volyn Oblast"
+        },
+        "AE, KE, MI, PP": {
+          "name": "Dnipropetrovsk Oblast"
+        },
+        "AH, KH, MH, TH": {
+          "name": "Donetsk Oblast",
+          "notes": "Partly occupied"
+        },
+        "AI, KI, EE, TI": {
+          "name": "Kyiv Oblast"
+        },
+        "AK, MK, TK": {
+          "name": "Crimea",
+          "notes": "Occupied since 2014; codes no longer issued by Ukraine"
+        },
+        "AM, KM, MB, TM": {
+          "name": "Zhytomyr Oblast"
+        },
+        "AO, KO, MO, MT": {
+          "name": "Zakarpattia Oblast"
+        },
+        "AP, KP, MP, TP": {
+          "name": "Zaporizhzhia Oblast"
+        },
+        "AT, KT, TO, XC": {
+          "name": "Ivano-Frankivsk Oblast"
+        },
+        "AX, KX, EX, XX": {
+          "name": "Kharkiv Oblast"
+        },
+        "BA, HA, EA, XA": {
+          "name": "Kirovohrad Oblast"
+        },
+        "BB, HB, EB, EP": {
+          "name": "Luhansk Oblast",
+          "notes": "Partly occupied"
+        },
+        "BC, HC, EC, CC": {
+          "name": "Lviv Oblast"
+        },
+        "BE, HE, XE, XH": {
+          "name": "Mykolaiv Oblast"
+        },
+        "BH, HH, EH, OO": {
+          "name": "Odesa Oblast"
+        },
+        "BI, HI, EI, XI": {
+          "name": "Poltava Oblast"
+        },
+        "BK, HK, EK, XK": {
+          "name": "Rivne Oblast"
+        },
+        "BM, HM, EM, XM": {
+          "name": "Sumy Oblast"
+        },
+        "BO, HO, EO, XO": {
+          "name": "Ternopil Oblast"
+        },
+        "BT, HT, ET, XT": {
+          "name": "Kherson Oblast"
+        },
+        "BX, HX, OX, PX": {
+          "name": "Khmelnytskyi Oblast"
+        },
+        "CA, IA, OA, PA": {
+          "name": "Cherkasy Oblast"
+        },
+        "CB, IB, OB, PB": {
+          "name": "Chernihiv Oblast"
+        },
+        "CE, IE, OE, PE": {
+          "name": "Chernivtsi Oblast"
+        },
+        "CH, IH, OH, PH": {
+          "name": "Sevastopol city",
+          "notes": "Occupied since 2014; codes no longer issued by Ukraine"
+        }
+      }
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic",
+      "description": "Three digits after CD/CC: 001-199 embassies, 200-299 international organizations, 300-399 consulates",
+      "plateColor": "#5b6b2f",
+      "textColor": "#ffffff",
+      "codes": {
+        "001": {
+          "name": "Russia",
+          "notes": "Not used since February 2022"
+        },
+        "002": {
+          "name": "United States"
+        },
+        "003": {
+          "name": "China"
+        },
+        "004": {
+          "name": "United Kingdom"
+        },
+        "005": {
+          "name": "France"
+        },
+        "006": {
+          "name": "Germany"
+        },
+        "007": {
+          "name": "Hungary"
+        },
+        "008": {
+          "name": "Lithuania"
+        },
+        "009": {
+          "name": "Bulgaria"
+        },
+        "010": {
+          "name": "Armenia"
+        },
+        "011": {
+          "name": "Australia"
+        },
+        "012": {
+          "name": "Israel"
+        },
+        "013": {
+          "name": "Belarus"
+        },
+        "014": {
+          "name": "Poland"
+        },
+        "015": {
+          "name": "Estonia"
+        },
+        "016": {
+          "name": "North Korea",
+          "notes": "Not used since July 2022"
+        },
+        "017": {
+          "name": "Sweden"
+        },
+        "018": {
+          "name": "Mexico"
+        },
+        "019": {
+          "name": "Greece"
+        },
+        "020": {
+          "name": "India"
+        },
+        "021": {
+          "name": "Iran"
+        },
+        "022": {
+          "name": "Mongolia"
+        },
+        "023": {
+          "name": "Vietnam"
+        },
+        "024": {
+          "name": "Austria"
+        },
+        "025": {
+          "name": "Egypt"
+        },
+        "026": {
+          "name": "Argentina"
+        },
+        "027": {
+          "name": "Japan"
+        },
+        "028": {
+          "name": "Canada"
+        },
+        "029": {
+          "name": "Portugal"
+        },
+        "030": {
+          "name": "Chile"
+        },
+        "031": {
+          "name": "Italy"
+        },
+        "032": {
+          "name": "Spain"
+        },
+        "033": {
+          "name": "Slovakia"
+        },
+        "034": {
+          "name": "Romania"
+        },
+        "035": {
+          "name": "Turkey"
+        },
+        "036": {
+          "name": "Norway"
+        },
+        "037": {
+          "name": "Algeria"
+        },
+        "038": {
+          "name": "Switzerland"
+        },
+        "039": {
+          "name": "Niger"
+        },
+        "040": {
+          "name": "Vatican City"
+        },
+        "041": {
+          "name": "Azerbaijan"
+        },
+        "042": {
+          "name": "South Korea"
+        },
+        "043": {
+          "name": "Brazil"
+        },
+        "044": {
+          "name": "Denmark"
+        },
+        "045": {
+          "name": "Latvia"
+        },
+        "046": {
+          "name": "Croatia"
+        },
+        "047": {
+          "name": "Cyprus"
+        },
+        "048": {
+          "name": "Czech Republic"
+        },
+        "049": {
+          "name": "Finland"
+        },
+        "050": {
+          "name": "Seychelles"
+        },
+        "051": {
+          "name": "United Nations"
+        },
+        "052": {
+          "name": "Central African Republic"
+        },
+        "053": {
+          "name": "Slovenia"
+        },
+        "054": {
+          "name": "Belgium"
+        },
+        "055": {
+          "name": "Moldova"
+        },
+        "056": {
+          "name": "Cuba"
+        },
+        "057": {
+          "name": "Philippines"
+        },
+        "058": {
+          "name": "South Africa"
+        },
+        "059": {
+          "name": "Pakistan"
+        },
+        "060": {
+          "name": "Libya"
+        },
+        "061": {
+          "name": "IBRD"
+        },
+        "062": {
+          "name": "IFC"
+        },
+        "063": {
+          "name": "Syria"
+        },
+        "064": {
+          "name": "Singapore"
+        },
+        "065": {
+          "name": "Ireland"
+        },
+        "066": {
+          "name": "Netherlands"
+        },
+        "067": {
+          "name": "Kazakhstan"
+        },
+        "068": {
+          "name": "Georgia"
+        },
+        "069": {
+          "name": "Iraq"
+        },
+        "070": {
+          "name": "Kyrgyzstan"
+        },
+        "071": {
+          "name": "Tajikistan"
+        },
+        "072": {
+          "name": "Uzbekistan"
+        },
+        "073": {
+          "name": "Turkmenistan"
+        },
+        "074": {
+          "name": "Thailand"
+        },
+        "075": {
+          "name": "Tunisia"
+        },
+        "076": {
+          "name": "Ghana"
+        },
+        "077, 090": {
+          "name": "Serbia"
+        },
+        "078": {
+          "name": "Liechtenstein"
+        },
+        "079": {
+          "name": "Indonesia"
+        },
+        "080": {
+          "name": "Morocco"
+        },
+        "081": {
+          "name": "Jordan"
+        },
+        "082": {
+          "name": "Kuwait"
+        },
+        "083": {
+          "name": "Luxembourg"
+        },
+        "084, 206": {
+          "name": "OSCE"
+        },
+        "085": {
+          "name": "Uruguay"
+        },
+        "086": {
+          "name": "Peru"
+        },
+        "087": {
+          "name": "Red Cross"
+        },
+        "088": {
+          "name": "Afghanistan"
+        },
+        "089": {
+          "name": "SCTU"
+        },
+        "091": {
+          "name": "Albania"
+        },
+        "092": {
+          "name": "North Macedonia"
+        },
+        "093": {
+          "name": "NATO"
+        },
+        "094": {
+          "name": "NATO Information Center"
+        },
+        "095": {
+          "name": "IMF"
+        },
+        "096": {
+          "name": "New Zealand"
+        },
+        "097": {
+          "name": "Bangladesh"
+        },
+        "098": {
+          "name": "European Union"
+        },
+        "099": {
+          "name": "EBRD"
+        },
+        "100": {
+          "name": "GDIP (service set)"
+        },
+        "199": {
+          "name": "Bank for reconstruction"
+        }
+      }
+    }
+  ]
+}

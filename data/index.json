@@ -1,4 +1,22 @@
 [
-    { "iso": "RU", "name": "Russia" },
-    { "iso": "FR", "name": "France" }
+    {
+      "iso": "BY",
+      "name": "Belarus"
+    },
+    {
+      "iso": "FR",
+      "name": "France"
+    },
+    {
+      "iso": "KZ",
+      "name": "Kazakhstan"
+    },
+    {
+      "iso": "RU",
+      "name": "Russia"
+    },
+    {
+      "iso": "UA",
+      "name": "Ukraine"
+    }
   ]

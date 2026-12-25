@@ -1,0 +1,286 @@
+{
+  "country": "Belarus",
+  "iso": "BY",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belarus"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "Region code is the final digit of the plate (1234 AB-5)",
+      "plateColor": "#ffffff",
+      "textColor": "#111111",
+      "codes": {
+        "1": {
+          "name": "Brest Region"
+        },
+        "2": {
+          "name": "Vitebsk Region"
+        },
+        "3": {
+          "name": "Gomel Region"
+        },
+        "4": {
+          "name": "Grodno Region"
+        },
+        "5": {
+          "name": "Minsk Region"
+        },
+        "6": {
+          "name": "Mogilev Region"
+        },
+        "7, 8": {
+          "name": "Minsk (city)"
+        }
+      }
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic",
+      "description": "The first two digits identify the country or organization",
+      "plateColor": "#1f4e9e",
+      "textColor": "#ffffff",
+      "codes": {
+        "01, 66": {
+          "name": "Executive Committee of the CIS"
+        },
+        "02": {
+          "name": "Armenia"
+        },
+        "03": {
+          "name": "Brazil"
+        },
+        "04": {
+          "name": "Bulgaria"
+        },
+        "05": {
+          "name": "United Kingdom"
+        },
+        "06": {
+          "name": "Hungary"
+        },
+        "07, 67": {
+          "name": "Germany"
+        },
+        "08": {
+          "name": "Georgia"
+        },
+        "09": {
+          "name": "Israel"
+        },
+        "10": {
+          "name": "India"
+        },
+        "11": {
+          "name": "Iraq"
+        },
+        "12": {
+          "name": "Iran"
+        },
+        "13": {
+          "name": "Italy"
+        },
+        "14, 83": {
+          "name": "Kazakhstan"
+        },
+        "15": {
+          "name": "China"
+        },
+        "16": {
+          "name": "North Korea"
+        },
+        "17": {
+          "name": "Cuba"
+        },
+        "18": {
+          "name": "Kyrgyzstan"
+        },
+        "19": {
+          "name": "Latvia"
+        },
+        "20, 71": {
+          "name": "Libya"
+        },
+        "21": {
+          "name": "Lithuania"
+        },
+        "22": {
+          "name": "Moldova"
+        },
+        "23": {
+          "name": "Nepal"
+        },
+        "24": {
+          "name": "Netherlands"
+        },
+        "25": {
+          "name": "South Korea"
+        },
+        "26": {
+          "name": "Poland"
+        },
+        "27, 68": {
+          "name": "Russia"
+        },
+        "28": {
+          "name": "Romania"
+        },
+        "29": {
+          "name": "Vatican"
+        },
+        "30": {
+          "name": "Slovenia"
+        },
+        "31, 69": {
+          "name": "United States"
+        },
+        "32": {
+          "name": "Tajikistan"
+        },
+        "33": {
+          "name": "Turkmenistan"
+        },
+        "34": {
+          "name": "Turkey"
+        },
+        "35": {
+          "name": "Ukraine"
+        },
+        "36": {
+          "name": "France"
+        },
+        "37": {
+          "name": "Czech Republic"
+        },
+        "38": {
+          "name": "Switzerland"
+        },
+        "39, 48": {
+          "name": "Sweden"
+        },
+        "40": {
+          "name": "Estonia"
+        },
+        "41": {
+          "name": "Serbia"
+        },
+        "42": {
+          "name": "Japan"
+        },
+        "43": {
+          "name": "International Science and Technology Center"
+        },
+        "44": {
+          "name": "Economic Court of the CIS"
+        },
+        "45": {
+          "name": "Ministry of Foreign Affairs"
+        },
+        "46": {
+          "name": "Palestine"
+        },
+        "47": {
+          "name": "Azerbaijan"
+        },
+        "49": {
+          "name": "Vietnam"
+        },
+        "50": {
+          "name": "Malta"
+        },
+        "51": {
+          "name": "United Nations"
+        },
+        "52": {
+          "name": "World Bank"
+        },
+        "53": {
+          "name": "European Bank for Reconstruction and Development"
+        },
+        "54": {
+          "name": "Organization for Security and Cooperation in Europe"
+        },
+        "55": {
+          "name": "Red Cross"
+        },
+        "56": {
+          "name": "International Organization for Migration"
+        },
+        "57": {
+          "name": "International Monetary and Financial Committee"
+        },
+        "58": {
+          "name": "International Monetary Fund"
+        },
+        "59": {
+          "name": "European Union"
+        },
+        "60": {
+          "name": "Syria"
+        },
+        "61": {
+          "name": "Venezuela"
+        },
+        "62": {
+          "name": "United Arab Emirates"
+        },
+        "63": {
+          "name": "Sri Lanka"
+        },
+        "64": {
+          "name": "Mongolia"
+        },
+        "65": {
+          "name": "Belgium"
+        },
+        "70": {
+          "name": "Cyprus"
+        },
+        "72": {
+          "name": "Iceland"
+        },
+        "73": {
+          "name": "Uruguay"
+        },
+        "74": {
+          "name": "Oman"
+        },
+        "75": {
+          "name": "South Africa"
+        },
+        "76": {
+          "name": "Peru"
+        },
+        "77": {
+          "name": "Bahrain"
+        },
+        "78": {
+          "name": "UNICEF"
+        },
+        "79": {
+          "name": "Dominican Republic"
+        },
+        "80": {
+          "name": "North Macedonia"
+        },
+        "81": {
+          "name": "Austria"
+        },
+        "82": {
+          "name": "Finland"
+        },
+        "84": {
+          "name": "Eurasian Development Bank"
+        },
+        "85": {
+          "name": "Croatia"
+        },
+        "86": {
+          "name": "Spain"
+        }
+      }
+    }
+  ]
+}

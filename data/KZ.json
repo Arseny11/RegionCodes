@@ -1,0 +1,352 @@
+{
+  "country": "Kazakhstan",
+  "iso": "KZ",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kazakhstan"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "Region code is the last two digits of the plate (689 BAK 45)",
+      "plateColor": "#ffffff",
+      "textColor": "#111111",
+      "codes": {
+        "01": {
+          "name": "Astana"
+        },
+        "02": {
+          "name": "Almaty"
+        },
+        "03": {
+          "name": "Akmola Region"
+        },
+        "04": {
+          "name": "Aktobe Region"
+        },
+        "05": {
+          "name": "Almaty Region"
+        },
+        "06": {
+          "name": "Atyrau Region"
+        },
+        "07": {
+          "name": "West Kazakhstan Region"
+        },
+        "08": {
+          "name": "Zhambyl Region"
+        },
+        "09": {
+          "name": "Karagandy Region"
+        },
+        "10": {
+          "name": "Kostanay Region"
+        },
+        "11": {
+          "name": "Kyzylorda Region"
+        },
+        "12": {
+          "name": "Mangystau Region"
+        },
+        "13": {
+          "name": "Turkestan Region"
+        },
+        "14": {
+          "name": "Pavlodar Region"
+        },
+        "15": {
+          "name": "North Kazakhstan Region"
+        },
+        "16": {
+          "name": "East Kazakhstan Region"
+        },
+        "17": {
+          "name": "Shymkent"
+        },
+        "18": {
+          "name": "Abai Region"
+        },
+        "19": {
+          "name": "Jetisu Region"
+        },
+        "20": {
+          "name": "Ulytau Region"
+        }
+      }
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic",
+      "description": "Three-digit code identifies the country or organization",
+      "plateColor": "#b3202a",
+      "textColor": "#ffffff",
+      "codes": {
+        "001": {
+          "name": "United States"
+        },
+        "002": {
+          "name": "Iran"
+        },
+        "003": {
+          "name": "China"
+        },
+        "004": {
+          "name": "Turkey"
+        },
+        "005": {
+          "name": "Germany"
+        },
+        "006": {
+          "name": "Pakistan"
+        },
+        "007": {
+          "name": "Israel"
+        },
+        "008": {
+          "name": "India"
+        },
+        "009": {
+          "name": "Canada"
+        },
+        "010": {
+          "name": "North Korea"
+        },
+        "011": {
+          "name": "France"
+        },
+        "012": {
+          "name": "Mongolia"
+        },
+        "013": {
+          "name": "Italy"
+        },
+        "014": {
+          "name": "Cuba"
+        },
+        "015": {
+          "name": "Hungary"
+        },
+        "016": {
+          "name": "Libya"
+        },
+        "017": {
+          "name": "Romania"
+        },
+        "018": {
+          "name": "United Kingdom"
+        },
+        "019": {
+          "name": "Russia"
+        },
+        "020": {
+          "name": "Armenia"
+        },
+        "021": {
+          "name": "Japan"
+        },
+        "022": {
+          "name": "Switzerland"
+        },
+        "023": {
+          "name": "Uzbekistan"
+        },
+        "024": {
+          "name": "Palestine"
+        },
+        "025": {
+          "name": "South Korea"
+        },
+        "026": {
+          "name": "Egypt"
+        },
+        "027": {
+          "name": "Czech Republic"
+        },
+        "028": {
+          "name": "Lithuania"
+        },
+        "029": {
+          "name": "Georgia"
+        },
+        "031": {
+          "name": "Tajikistan"
+        },
+        "032": {
+          "name": "Poland"
+        },
+        "033": {
+          "name": "Bulgaria"
+        },
+        "034": {
+          "name": "Ukraine"
+        },
+        "035": {
+          "name": "Afghanistan"
+        },
+        "036": {
+          "name": "Central Asia Regional Economic Cooperation Program"
+        },
+        "037": {
+          "name": "UNICEF"
+        },
+        "038": {
+          "name": "Lebanon"
+        },
+        "039": {
+          "name": "Kyrgyzstan"
+        },
+        "040": {
+          "name": "European Union"
+        },
+        "041": {
+          "name": "Vatican City"
+        },
+        "042": {
+          "name": "Netherlands"
+        },
+        "043": {
+          "name": "Croatia"
+        },
+        "044": {
+          "name": "Australia"
+        },
+        "045": {
+          "name": "United Nations High Commissioner for Refugees"
+        },
+        "046": {
+          "name": "UNESCO"
+        },
+        "047": {
+          "name": "MIR"
+        },
+        "048": {
+          "name": "International Fund for Saving the Aral Sea"
+        },
+        "049": {
+          "name": "Malaysia"
+        },
+        "050": {
+          "name": "Greece"
+        },
+        "051": {
+          "name": "Belgium"
+        },
+        "052": {
+          "name": "Saudi Arabia"
+        },
+        "053": {
+          "name": "Islamic Development Bank"
+        },
+        "054": {
+          "name": "Belarus"
+        },
+        "055": {
+          "name": "Asian Development Bank"
+        },
+        "056": {
+          "name": "International Organization for Migration"
+        },
+        "057": {
+          "name": "Eurasian Economic Community"
+        },
+        "058": {
+          "name": "OSCE"
+        },
+        "059": {
+          "name": "Thailand"
+        },
+        "060": {
+          "name": "Latvia"
+        },
+        "061": {
+          "name": "Turkmenistan"
+        },
+        "062": {
+          "name": "Spain"
+        },
+        "063": {
+          "name": "United Nations Office on Drugs and Crime"
+        },
+        "064": {
+          "name": "Red Cross"
+        },
+        "065": {
+          "name": "United Nations"
+        },
+        "067": {
+          "name": "Sweden"
+        },
+        "068": {
+          "name": "Austria"
+        },
+        "069": {
+          "name": "Yemen"
+        },
+        "070": {
+          "name": "Sovereign Military Order of Malta"
+        },
+        "071": {
+          "name": "South Africa"
+        },
+        "072": {
+          "name": "Norway"
+        },
+        "073": {
+          "name": "Azerbaijan"
+        },
+        "074": {
+          "name": "Slovakia"
+        },
+        "075": {
+          "name": "Denmark"
+        },
+        "076": {
+          "name": "Finland"
+        },
+        "078": {
+          "name": "International Finance Corporation"
+        },
+        "079": {
+          "name": "United Arab Emirates"
+        },
+        "080": {
+          "name": "Conference on Interaction and Confidence-Building Measures in Asia"
+        },
+        "081": {
+          "name": "Eurasian Development Bank"
+        },
+        "082": {
+          "name": "Brazil"
+        },
+        "083": {
+          "name": "Central Asia Regional AIDS Project Management Team"
+        },
+        "084": {
+          "name": "Oman"
+        },
+        "085": {
+          "name": "Jordan"
+        },
+        "086": {
+          "name": "World Health Organization"
+        },
+        "087": {
+          "name": "Vietnam"
+        },
+        "088": {
+          "name": "Qatar"
+        },
+        "089": {
+          "name": "Iraq"
+        },
+        "097": {
+          "name": "United Nations Development Program"
+        },
+        "100": {
+          "name": "Ministry of Foreign Affairs"
+        }
+      }
+    }
+  ]
+}
