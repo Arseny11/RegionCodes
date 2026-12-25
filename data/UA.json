@@ -26,15 +26,13 @@
           "name": "Dnipropetrovsk Oblast"
         },
         "AH, KH, MH, TH": {
-          "name": "Donetsk Oblast",
-          "notes": "Partly occupied"
+          "name": "Donetsk Oblast"
         },
         "AI, KI, EE, TI": {
           "name": "Kyiv Oblast"
         },
         "AK, MK, TK": {
-          "name": "Crimea",
-          "notes": "Occupied since 2014; codes no longer issued by Ukraine"
+          "name": "Crimea"
         },
         "AM, KM, MB, TM": {
           "name": "Zhytomyr Oblast"
@@ -55,8 +53,7 @@
           "name": "Kirovohrad Oblast"
         },
         "BB, HB, EB, EP": {
-          "name": "Luhansk Oblast",
-          "notes": "Partly occupied"
+          "name": "Luhansk Oblast"
         },
         "BC, HC, EC, CC": {
           "name": "Lviv Oblast"
@@ -95,8 +92,7 @@
           "name": "Chernivtsi Oblast"
         },
         "CH, IH, OH, PH": {
-          "name": "Sevastopol city",
-          "notes": "Occupied since 2014; codes no longer issued by Ukraine"
+          "name": "Sevastopol city"
         }
       }
     },

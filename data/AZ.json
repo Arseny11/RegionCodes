@@ -1,0 +1,238 @@
+{
+  "country": "Azerbaijan",
+  "iso": "AZ",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    "https://dyp.gov.az/?limited/az/content/210/",
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Azerbaijan"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "The first two digits are the district code (90-AA-001). Source: State Traffic Police of Azerbaijan",
+      "plateColor": "#ffffff",
+      "textColor": "#111111",
+      "codes": {
+        "01": {
+          "name": "Absheron"
+        },
+        "02": {
+          "name": "Agdam"
+        },
+        "03": {
+          "name": "Agdash"
+        },
+        "04": {
+          "name": "Aghjabadi"
+        },
+        "05": {
+          "name": "Agstafa"
+        },
+        "06": {
+          "name": "Agsu"
+        },
+        "07": {
+          "name": "Astara"
+        },
+        "08": {
+          "name": "Balakan"
+        },
+        "09": {
+          "name": "Barda"
+        },
+        "10, 90, 77, 88": {
+          "name": "Baku",
+          "notes": "Codes 77 and 88 are not on the police list; added from Wikipedia"
+        },
+        "11": {
+          "name": "Beylagan"
+        },
+        "12": {
+          "name": "Bilasuvar"
+        },
+        "14": {
+          "name": "Jabrayil"
+        },
+        "15": {
+          "name": "Jalilabad"
+        },
+        "16": {
+          "name": "Dashkasan"
+        },
+        "17": {
+          "name": "Davachi"
+        },
+        "18": {
+          "name": "Shirvan"
+        },
+        "19": {
+          "name": "Fuzuli"
+        },
+        "20": {
+          "name": "Ganja"
+        },
+        "21": {
+          "name": "Gadabay"
+        },
+        "22": {
+          "name": "Goranboy"
+        },
+        "23": {
+          "name": "Goychay"
+        },
+        "24": {
+          "name": "Hajigabul"
+        },
+        "25": {
+          "name": "Khanlar"
+        },
+        "26": {
+          "name": "Khankendi"
+        },
+        "27": {
+          "name": "Khachmaz"
+        },
+        "28": {
+          "name": "Khojavend"
+        },
+        "29": {
+          "name": "Khizi"
+        },
+        "30": {
+          "name": "Imishli"
+        },
+        "31": {
+          "name": "Ismayilli"
+        },
+        "32": {
+          "name": "Kalbajar"
+        },
+        "33": {
+          "name": "Kurdamir"
+        },
+        "34": {
+          "name": "Qakh"
+        },
+        "35": {
+          "name": "Gazakh"
+        },
+        "36": {
+          "name": "Gabala"
+        },
+        "37": {
+          "name": "Gobustan"
+        },
+        "38": {
+          "name": "Gusar"
+        },
+        "39": {
+          "name": "Gubadli"
+        },
+        "40": {
+          "name": "Guba"
+        },
+        "41": {
+          "name": "Lachin"
+        },
+        "42": {
+          "name": "Lankaran"
+        },
+        "43": {
+          "name": "Lerik"
+        },
+        "44": {
+          "name": "Masally"
+        },
+        "45": {
+          "name": "Mingachevir"
+        },
+        "46": {
+          "name": "Naftalan"
+        },
+        "47": {
+          "name": "Neftchala"
+        },
+        "48": {
+          "name": "Oguz"
+        },
+        "49": {
+          "name": "Saatly"
+        },
+        "50": {
+          "name": "Sumgait"
+        },
+        "51": {
+          "name": "Samukh"
+        },
+        "52": {
+          "name": "Salyan"
+        },
+        "53": {
+          "name": "Siyazan"
+        },
+        "54": {
+          "name": "Sabirabad"
+        },
+        "55": {
+          "name": "Shaki"
+        },
+        "56": {
+          "name": "Shamakhi"
+        },
+        "57": {
+          "name": "Shamkir"
+        },
+        "58": {
+          "name": "Shusha"
+        },
+        "59": {
+          "name": "Tartar"
+        },
+        "60": {
+          "name": "Tovuz"
+        },
+        "61": {
+          "name": "Ujar"
+        },
+        "62": {
+          "name": "Zaqatala"
+        },
+        "63": {
+          "name": "Zardab"
+        },
+        "64": {
+          "name": "Zangilan"
+        },
+        "65": {
+          "name": "Yardimli"
+        },
+        "66": {
+          "name": "Yevlakh"
+        },
+        "67": {
+          "name": "Babek"
+        },
+        "68": {
+          "name": "Sharur"
+        },
+        "69": {
+          "name": "Ordubad"
+        },
+        "70": {
+          "name": "Nakhchivan city"
+        },
+        "71": {
+          "name": "Shahbuz"
+        },
+        "72": {
+          "name": "Julfa"
+        },
+        "85": {
+          "name": "Nakhchivan"
+        }
+      }
+    }
+    
+  ]
+}

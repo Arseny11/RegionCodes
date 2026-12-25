@@ -1,5 +1,9 @@
 [
     {
+      "iso": "AZ",
+      "name": "Azerbaijan"
+    },
+    {
       "iso": "BY",
       "name": "Belarus"
     },
@@ -14,6 +18,10 @@
     {
       "iso": "RU",
       "name": "Russia"
+    },
+    {
+      "iso": "TR",
+      "name": "Turkey"
     },
     {
       "iso": "UA",
