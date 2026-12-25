@@ -67,7 +67,7 @@ function showResult() {
   const target = stripZeros(raw);
   const match = Object.entries(category.codes)
   .find(([key]) => key.split(",").some(c => stripZeros(normalize(c)) === target));
-  
+
   if (match) {
     const [code, entry] = match;
     let text = `${code} = ${entry.name}`;
@@ -97,6 +97,15 @@ async function onCountryChange() {
   }
 }
 
+const DEFAULT_COUNTRY = "FR";
+
+function pickInitialCountry(isoList) {
+  const region = (navigator.language || "").split("-")[1];
+  if (region && isoList.includes(region.toUpperCase())) return region.toUpperCase();
+
+  return isoList.includes(DEFAULT_COUNTRY) ? DEFAULT_COUNTRY : isoList[0];
+}
+
 async function init() {
   try {
     const countries = await fetchJSON("data/index.json");
@@ -107,6 +116,7 @@ async function init() {
       opt.textContent = c.name;
       countrySelect.appendChild(opt);
     }
+    countrySelect.value = pickInitialCountry(countries.map(c => c.iso));
     await onCountryChange();
     codeInput.focus();
   } catch (err) {
