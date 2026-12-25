@@ -32,6 +32,11 @@ function normalize(value) {
   return value.trim().toUpperCase();
 }
 
+function stripZeros(value) {
+  const stripped = value.replace(/^0+/, "");
+  return stripped === "" && value !== "" ? "0" : stripped;
+}
+
 function showResult() {
   resultEl.textContent = "";
   const raw = normalize(codeInput.value);
@@ -45,10 +50,13 @@ function showResult() {
   const category = current.categories.find(c => c.id === categorySelect.value);
   if (!category) return;
 
-  const entry = category.codes[raw];
+  const target = stripZeros(raw);
+  const match = Object.entries(category.codes)
+    .find(([code]) => stripZeros(normalize(code)) === target);
 
-  if (entry) {
-    let text = `${raw} = ${entry.name}`;
+  if (match) {
+    const [code, entry] = match;
+    let text = `${code} = ${entry.name}`;
     if (entry.notes) text += ` (${entry.notes})`;
     resultEl.textContent = text;
   } else {
