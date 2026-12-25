@@ -1,0 +1,914 @@
+{
+  "country": "France",
+  "iso": "FR",
+  "lastReviewed": "2026-12-25",
+  "sources": [
+    "https://fr.wikipedia.org/wiki/Plaque_diplomatique_en_France"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "Department numbers (mandatory on pre-2009 plates, owner's choice since 2009)",
+      "plateColor": "#003399",
+      "textColor": "#ffffff",
+      "codes": {
+        "01": {
+          "name": "Ain"
+        },
+        "02": {
+          "name": "Aisne"
+        },
+        "03": {
+          "name": "Allier"
+        },
+        "04": {
+          "name": "Alpes-de-Haute-Provence"
+        },
+        "05": {
+          "name": "Hautes-Alpes"
+        },
+        "06": {
+          "name": "Alpes-Maritimes"
+        },
+        "07": {
+          "name": "Ardèche"
+        },
+        "08": {
+          "name": "Ardennes"
+        },
+        "09": {
+          "name": "Ariège"
+        },
+        "10": {
+          "name": "Aube"
+        },
+        "11": {
+          "name": "Aude"
+        },
+        "12": {
+          "name": "Aveyron"
+        },
+        "13": {
+          "name": "Bouches-du-Rhône"
+        },
+        "14": {
+          "name": "Calvados"
+        },
+        "15": {
+          "name": "Cantal"
+        },
+        "16": {
+          "name": "Charente"
+        },
+        "17": {
+          "name": "Charente-Maritime"
+        },
+        "18": {
+          "name": "Cher"
+        },
+        "19": {
+          "name": "Corrèze"
+        },
+        "2A": {
+          "name": "Corse-du-Sud",
+          "notes": "Corsica (department 20 before 1976)"
+        },
+        "2B": {
+          "name": "Haute-Corse",
+          "notes": "Corsica (department 20 before 1976)"
+        },
+        "21": {
+          "name": "Côte-d'Or"
+        },
+        "22": {
+          "name": "Côtes-d'Armor"
+        },
+        "23": {
+          "name": "Creuse"
+        },
+        "24": {
+          "name": "Dordogne"
+        },
+        "25": {
+          "name": "Doubs"
+        },
+        "26": {
+          "name": "Drôme"
+        },
+        "27": {
+          "name": "Eure"
+        },
+        "28": {
+          "name": "Eure-et-Loir"
+        },
+        "29": {
+          "name": "Finistère"
+        },
+        "30": {
+          "name": "Gard"
+        },
+        "31": {
+          "name": "Haute-Garonne"
+        },
+        "32": {
+          "name": "Gers"
+        },
+        "33": {
+          "name": "Gironde"
+        },
+        "34": {
+          "name": "Hérault"
+        },
+        "35": {
+          "name": "Ille-et-Vilaine"
+        },
+        "36": {
+          "name": "Indre"
+        },
+        "37": {
+          "name": "Indre-et-Loire"
+        },
+        "38": {
+          "name": "Isère"
+        },
+        "39": {
+          "name": "Jura"
+        },
+        "40": {
+          "name": "Landes"
+        },
+        "41": {
+          "name": "Loir-et-Cher"
+        },
+        "42": {
+          "name": "Loire"
+        },
+        "43": {
+          "name": "Haute-Loire"
+        },
+        "44": {
+          "name": "Loire-Atlantique"
+        },
+        "45": {
+          "name": "Loiret"
+        },
+        "46": {
+          "name": "Lot"
+        },
+        "47": {
+          "name": "Lot-et-Garonne"
+        },
+        "48": {
+          "name": "Lozère"
+        },
+        "49": {
+          "name": "Maine-et-Loire"
+        },
+        "50": {
+          "name": "Manche"
+        },
+        "51": {
+          "name": "Marne"
+        },
+        "52": {
+          "name": "Haute-Marne"
+        },
+        "53": {
+          "name": "Mayenne"
+        },
+        "54": {
+          "name": "Meurthe-et-Moselle"
+        },
+        "55": {
+          "name": "Meuse"
+        },
+        "56": {
+          "name": "Morbihan"
+        },
+        "57": {
+          "name": "Moselle"
+        },
+        "58": {
+          "name": "Nièvre"
+        },
+        "59": {
+          "name": "Nord"
+        },
+        "60": {
+          "name": "Oise"
+        },
+        "61": {
+          "name": "Orne"
+        },
+        "62": {
+          "name": "Pas-de-Calais"
+        },
+        "63": {
+          "name": "Puy-de-Dôme"
+        },
+        "64": {
+          "name": "Pyrénées-Atlantiques"
+        },
+        "65": {
+          "name": "Hautes-Pyrénées"
+        },
+        "66": {
+          "name": "Pyrénées-Orientales"
+        },
+        "67": {
+          "name": "Bas-Rhin"
+        },
+        "68": {
+          "name": "Haut-Rhin"
+        },
+        "69": {
+          "name": "Rhône"
+        },
+        "70": {
+          "name": "Haute-Saône"
+        },
+        "71": {
+          "name": "Saône-et-Loire"
+        },
+        "72": {
+          "name": "Sarthe"
+        },
+        "73": {
+          "name": "Savoie"
+        },
+        "74": {
+          "name": "Haute-Savoie"
+        },
+        "75": {
+          "name": "Paris"
+        },
+        "76": {
+          "name": "Seine-Maritime"
+        },
+        "77": {
+          "name": "Seine-et-Marne"
+        },
+        "78": {
+          "name": "Yvelines"
+        },
+        "79": {
+          "name": "Deux-Sèvres"
+        },
+        "80": {
+          "name": "Somme"
+        },
+        "81": {
+          "name": "Tarn"
+        },
+        "82": {
+          "name": "Tarn-et-Garonne"
+        },
+        "83": {
+          "name": "Var"
+        },
+        "84": {
+          "name": "Vaucluse"
+        },
+        "85": {
+          "name": "Vendée"
+        },
+        "86": {
+          "name": "Vienne"
+        },
+        "87": {
+          "name": "Haute-Vienne"
+        },
+        "88": {
+          "name": "Vosges"
+        },
+        "89": {
+          "name": "Yonne"
+        },
+        "90": {
+          "name": "Territoire de Belfort"
+        },
+        "91": {
+          "name": "Essonne"
+        },
+        "92": {
+          "name": "Hauts-de-Seine"
+        },
+        "93": {
+          "name": "Seine-Saint-Denis"
+        },
+        "94": {
+          "name": "Val-de-Marne"
+        },
+        "95": {
+          "name": "Val-d'Oise"
+        },
+        "971": {
+          "name": "Guadeloupe",
+          "notes": "Overseas department"
+        },
+        "972": {
+          "name": "Martinique",
+          "notes": "Overseas department"
+        },
+        "973": {
+          "name": "Guyane",
+          "notes": "Overseas department"
+        },
+        "974": {
+          "name": "La Réunion",
+          "notes": "Overseas department"
+        },
+        "976": {
+          "name": "Mayotte",
+          "notes": "Overseas department"
+        }
+      }
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic",
+      "description": "Country code before CD / CMD on green plates",
+      "plateColor": "#00694a",
+      "textColor": "#ff9f1c",
+      "codes": {
+        "001, 201": {
+          "name": "Afghanistan"
+        },
+        "002, 202": {
+          "name": "South Africa"
+        },
+        "003, 203": {
+          "name": "Albania"
+        },
+        "004, 204": {
+          "name": "Algeria"
+        },
+        "005, 205": {
+          "name": "Germany"
+        },
+        "006, 206": {
+          "name": "United States"
+        },
+        "007, 207": {
+          "name": "Egypt"
+        },
+        "008, 208": {
+          "name": "Saudi Arabia"
+        },
+        "009, 209": {
+          "name": "Argentina"
+        },
+        "010, 210": {
+          "name": "Australia"
+        },
+        "011, 211": {
+          "name": "Austria"
+        },
+        "012, 212": {
+          "name": "Belgium"
+        },
+        "013, 213": {
+          "name": "Myanmar"
+        },
+        "014, 214": {
+          "name": "Bolivia"
+        },
+        "015, 215": {
+          "name": "Bhutan"
+        },
+        "016, 216": {
+          "name": "Brazil"
+        },
+        "017, 217": {
+          "name": "Bulgaria"
+        },
+        "018, 218": {
+          "name": "Burundi"
+        },
+        "019, 219": {
+          "name": "Cambodia"
+        },
+        "020, 220": {
+          "name": "Cameroon"
+        },
+        "021, 221": {
+          "name": "Canada"
+        },
+        "022, 222": {
+          "name": "Central African Republic"
+        },
+        "023, 223": {
+          "name": "Sri Lanka"
+        },
+        "024, 224": {
+          "name": "Chile"
+        },
+        "026, 226": {
+          "name": "China"
+        },
+        "027, 227": {
+          "name": "Cyprus"
+        },
+        "028, 228": {
+          "name": "Colombia"
+        },
+        "029, 229": {
+          "name": "Congo (Brazzaville)"
+        },
+        "030, 230": {
+          "name": "Democratic Republic of the Congo"
+        },
+        "031, 231": {
+          "name": "South Korea"
+        },
+        "032, 232": {
+          "name": "Costa Rica"
+        },
+        "033, 233": {
+          "name": "Ivory Coast"
+        },
+        "034, 234": {
+          "name": "Cuba"
+        },
+        "035, 235": {
+          "name": "Benin"
+        },
+        "036, 236": {
+          "name": "Denmark"
+        },
+        "037, 237": {
+          "name": "Dominican Republic"
+        },
+        "038, 238": {
+          "name": "El Salvador"
+        },
+        "039, 239": {
+          "name": "Ecuador"
+        },
+        "040, 240": {
+          "name": "Spain"
+        },
+        "041, 241": {
+          "name": "Ethiopia"
+        },
+        "042, 242": {
+          "name": "Finland"
+        },
+        "043, 243": {
+          "name": "Gabon"
+        },
+        "044, 244": {
+          "name": "Ghana"
+        },
+        "045, 245": {
+          "name": "United Kingdom"
+        },
+        "046, 246": {
+          "name": "Greece"
+        },
+        "047, 247": {
+          "name": "Guatemala"
+        },
+        "048, 248": {
+          "name": "Guinea"
+        },
+        "049, 249": {
+          "name": "Haiti"
+        },
+        "050, 250": {
+          "name": "Burkina Faso"
+        },
+        "051, 251": {
+          "name": "Honduras"
+        },
+        "052, 252": {
+          "name": "Hungary"
+        },
+        "053, 253": {
+          "name": "India"
+        },
+        "054, 254": {
+          "name": "Indonesia"
+        },
+        "055, 255": {
+          "name": "Iraq (UNESCO representation)"
+        },
+        "056, 256": {
+          "name": "Iran"
+        },
+        "057, 257": {
+          "name": "Ireland"
+        },
+        "058, 258": {
+          "name": "Iceland"
+        },
+        "059, 259": {
+          "name": "Israel"
+        },
+        "060, 260": {
+          "name": "Italy"
+        },
+        "061, 261": {
+          "name": "Jamaica"
+        },
+        "062, 262": {
+          "name": "Japan"
+        },
+        "063, 263": {
+          "name": "Jordan"
+        },
+        "064, 264": {
+          "name": "Kenya"
+        },
+        "065, 265": {
+          "name": "Kuwait"
+        },
+        "066, 266": {
+          "name": "Laos"
+        },
+        "067, 267": {
+          "name": "Lebanon"
+        },
+        "068, 268": {
+          "name": "Liberia"
+        },
+        "069, 269": {
+          "name": "Libya"
+        },
+        "070, 270": {
+          "name": "Liechtenstein"
+        },
+        "071, 271": {
+          "name": "Luxembourg"
+        },
+        "072, 272": {
+          "name": "Malaysia"
+        },
+        "073, 273": {
+          "name": "Malawi"
+        },
+        "074, 274": {
+          "name": "Madagascar"
+        },
+        "075, 275": {
+          "name": "Mali"
+        },
+        "076, 276": {
+          "name": "Morocco"
+        },
+        "077, 277": {
+          "name": "Mauritania"
+        },
+        "078, 278": {
+          "name": "Mexico"
+        },
+        "079, 279": {
+          "name": "Monaco"
+        },
+        "080, 280": {
+          "name": "Nepal"
+        },
+        "081, 281": {
+          "name": "Nicaragua"
+        },
+        "082, 282": {
+          "name": "Niger"
+        },
+        "083, 283": {
+          "name": "Nigeria"
+        },
+        "084, 284": {
+          "name": "Norway"
+        },
+        "085, 285": {
+          "name": "New Zealand"
+        },
+        "086, 286": {
+          "name": "Uganda"
+        },
+        "087, 287": {
+          "name": "Pakistan"
+        },
+        "088, 288": {
+          "name": "Panama"
+        },
+        "089, 289": {
+          "name": "Paraguay"
+        },
+        "090, 290": {
+          "name": "Netherlands"
+        },
+        "091, 291": {
+          "name": "Peru"
+        },
+        "092, 292": {
+          "name": "Philippines"
+        },
+        "093, 293": {
+          "name": "Poland"
+        },
+        "094, 294": {
+          "name": "Portugal"
+        },
+        "096, 296": {
+          "name": "Romania"
+        },
+        "097, 297": {
+          "name": "Rwanda"
+        },
+        "098, 298": {
+          "name": "San Marino"
+        },
+        "099, 299": {
+          "name": "Holy See"
+        },
+        "100, 300": {
+          "name": "Senegal"
+        },
+        "101, 301": {
+          "name": "Sierra Leone"
+        },
+        "102, 302": {
+          "name": "Somalia"
+        },
+        "103, 303": {
+          "name": "Sudan"
+        },
+        "104, 304": {
+          "name": "Sweden"
+        },
+        "105, 305": {
+          "name": "Switzerland"
+        },
+        "106, 306": {
+          "name": "Syria"
+        },
+        "107, 307": {
+          "name": "Tanzania"
+        },
+        "108, 308": {
+          "name": "Chad"
+        },
+        "110, 310": {
+          "name": "Thailand"
+        },
+        "111, 311": {
+          "name": "Togo"
+        },
+        "112, 312": {
+          "name": "Trinidad and Tobago"
+        },
+        "113, 313": {
+          "name": "Tunisia"
+        },
+        "114, 314": {
+          "name": "Turkey"
+        },
+        "115, 315": {
+          "name": "Russia"
+        },
+        "116, 316": {
+          "name": "Uruguay"
+        },
+        "117, 317": {
+          "name": "Venezuela"
+        },
+        "118, 318": {
+          "name": "Vietnam"
+        },
+        "119, 319": {
+          "name": "Yemen"
+        },
+        "121, 321": {
+          "name": "Zambia"
+        },
+        "122, 322": {
+          "name": "Mauritius"
+        },
+        "123, 323": {
+          "name": "Mongolia"
+        },
+        "125, 325": {
+          "name": "Bangladesh"
+        },
+        "126, 326": {
+          "name": "Qatar"
+        },
+        "127, 327": {
+          "name": "United Arab Emirates"
+        },
+        "129, 329": {
+          "name": "Singapore"
+        },
+        "130, 330": {
+          "name": "Oman"
+        },
+        "131, 331": {
+          "name": "Bahrain"
+        },
+        "132, 332": {
+          "name": "North Korea"
+        },
+        "133, 333": {
+          "name": "Seychelles"
+        },
+        "134, 334": {
+          "name": "Malta"
+        },
+        "135, 335": {
+          "name": "Djibouti"
+        },
+        "136, 336": {
+          "name": "Comoros"
+        },
+        "137, 337": {
+          "name": "Angola"
+        },
+        "138, 338": {
+          "name": "Equatorial Guinea"
+        },
+        "139, 339": {
+          "name": "Zimbabwe"
+        },
+        "140, 340": {
+          "name": "Cape Verde"
+        },
+        "141, 341": {
+          "name": "Guinea-Bissau"
+        },
+        "142, 342": {
+          "name": "Mozambique"
+        },
+        "143, 343": {
+          "name": "Suriname"
+        },
+        "144, 344": {
+          "name": "Saint Lucia"
+        },
+        "145, 345": {
+          "name": "Gambia"
+        },
+        "146, 346": {
+          "name": "Brunei"
+        },
+        "147, 347": {
+          "name": "Sao Tome and Principe"
+        },
+        "148, 348": {
+          "name": "Belize"
+        },
+        "149, 349": {
+          "name": "Namibia"
+        },
+        "150, 350": {
+          "name": "Estonia"
+        },
+        "151, 351": {
+          "name": "Latvia"
+        },
+        "152, 352": {
+          "name": "Lithuania"
+        },
+        "153, 353": {
+          "name": "Ukraine"
+        },
+        "154, 354": {
+          "name": "Bahamas"
+        },
+        "155, 355": {
+          "name": "Barbados"
+        },
+        "156, 356": {
+          "name": "Botswana"
+        },
+        "157, 357": {
+          "name": "Fiji"
+        },
+        "158, 358": {
+          "name": "Grenada"
+        },
+        "159, 359": {
+          "name": "Guyana"
+        },
+        "160, 360": {
+          "name": "Lesotho"
+        },
+        "161, 361": {
+          "name": "Papua New Guinea"
+        },
+        "162, 362": {
+          "name": "Samoa"
+        },
+        "163, 363": {
+          "name": "Tonga"
+        },
+        "164, 364": {
+          "name": "Antigua and Barbuda"
+        },
+        "165, 365": {
+          "name": "Slovenia"
+        },
+        "166, 366": {
+          "name": "Croatia"
+        },
+        "167, 367": {
+          "name": "Slovakia"
+        },
+        "168, 368": {
+          "name": "Czechia"
+        },
+        "169, 369": {
+          "name": "Bosnia and Herzegovina"
+        },
+        "170, 370": {
+          "name": "North Macedonia"
+        },
+        "171, 371": {
+          "name": "Armenia"
+        },
+        "172, 372": {
+          "name": "Belarus"
+        },
+        "173, 373": {
+          "name": "Kazakhstan"
+        },
+        "174, 374": {
+          "name": "Georgia"
+        },
+        "175, 375": {
+          "name": "Turkmenistan"
+        },
+        "176, 376": {
+          "name": "Iraq (interests section)"
+        },
+        "177, 377": {
+          "name": "Uzbekistan"
+        },
+        "178, 378": {
+          "name": "Azerbaijan"
+        },
+        "179, 379": {
+          "name": "Andorra"
+        },
+        "180, 380": {
+          "name": "Eritrea"
+        },
+        "181, 381": {
+          "name": "Moldova"
+        },
+        "182, 382": {
+          "name": "Saint Vincent and the Grenadines"
+        },
+        "183, 383": {
+          "name": "Dominica"
+        },
+        "184, 384": {
+          "name": "Saint Kitts and Nevis"
+        },
+        "185, 385": {
+          "name": "Montenegro"
+        },
+        "186, 386": {
+          "name": "Solomon Islands"
+        },
+        "187, 387": {
+          "name": "Palau"
+        },
+        "188, 388": {
+          "name": "Cook Islands"
+        },
+        "189, 389": {
+          "name": "Kyrgyzstan"
+        },
+        "190, 390": {
+          "name": "Quebec"
+        },
+        "191, 391": {
+          "name": "International Court of Justice"
+        },
+        "193, 393": {
+          "name": "North Korea (trade representation)"
+        },
+        "195, 395": {
+          "name": "Permanent delegation of the Palestinian Authority"
+        },
+        "196, 396": {
+          "name": "Taiwan (trade representation)"
+        },
+        "197, 397": {
+          "name": "Kosovo"
+        },
+        "198, 398": {
+          "name": "South Sudan"
+        },
+        "199, 399": {
+          "name": "Tajikistan"
+        },
+        "200, 400": {
+          "name": "France (representations to international organizations)"
+        }
+      }
+    }
+  ]
+}

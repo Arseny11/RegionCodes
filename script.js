@@ -66,8 +66,8 @@ function showResult() {
 
   const target = stripZeros(raw);
   const match = Object.entries(category.codes)
-    .find(([code]) => stripZeros(normalize(code)) === target);
-
+  .find(([key]) => key.split(",").some(c => stripZeros(normalize(c)) === target));
+  
   if (match) {
     const [code, entry] = match;
     let text = `${code} = ${entry.name}`;

@@ -2,37 +2,879 @@
     "country": "Russia",
     "iso": "RU",
     "lastReviewed": "2026-12-25",
-    "sources": [],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Russia",
+      "https://dgp.mid.ru/currentinfo/dipnomers.php"
+    ],
     "categories": [
       {
         "id": "regular",
         "label": "Civilian",
-        "description": "Standard civilian plates",
+        "description": "Regional codes on standard civilian plates",
         "plateColor": "#ffffff",
         "textColor": "#111111",
         "codes": {
-          "77": { "name": "Moscow", "notes": "Also 97, 99, 177, 197, 777" },
-          "78": { "name": "Saint Petersburg" },
-          "50": { "name": "Moscow Oblast" }
+          "01": {
+            "name": "Republic of Adygea"
+          },
+          "02, 102, 702": {
+            "name": "Republic of Bashkortostan"
+          },
+          "03": {
+            "name": "Republic of Buryatia"
+          },
+          "04": {
+            "name": "Altai Republic"
+          },
+          "05, 105": {
+            "name": "Republic of Dagestan"
+          },
+          "06": {
+            "name": "Republic of Ingushetia"
+          },
+          "07": {
+            "name": "Kabardino-Balkar Republic"
+          },
+          "08": {
+            "name": "Republic of Kalmykia"
+          },
+          "09": {
+            "name": "Karachay-Cherkess Republic"
+          },
+          "10": {
+            "name": "Republic of Karelia"
+          },
+          "11": {
+            "name": "Komi Republic"
+          },
+          "12": {
+            "name": "Mari El Republic"
+          },
+          "13, 113": {
+            "name": "Republic of Mordovia"
+          },
+          "14": {
+            "name": "Sakha Republic (Yakutia)"
+          },
+          "15": {
+            "name": "Republic of North Ossetia-Alania"
+          },
+          "16, 116, 716": {
+            "name": "Republic of Tatarstan"
+          },
+          "17": {
+            "name": "Tuva Republic"
+          },
+          "18": {
+            "name": "Udmurt Republic"
+          },
+          "19": {
+            "name": "Republic of Khakassia"
+          },
+          "20, 95": {
+            "name": "Chechen Republic",
+            "notes": "Legacy code: Chechen Republic (old code)"
+          },
+          "21, 121": {
+            "name": "Chuvash Republic"
+          },
+          "22, 122": {
+            "name": "Altai Krai"
+          },
+          "23, 93, 123, 193, 323": {
+            "name": "Krasnodar Krai"
+          },
+          "24, 88, 124, 224": {
+            "name": "Krasnoyarsk Krai",
+            "notes": "Legacy code: Krasnoyarsk Krai (former)"
+          },
+          "25, 125": {
+            "name": "Primorsky Krai"
+          },
+          "26, 126": {
+            "name": "Stavropol Krai"
+          },
+          "27": {
+            "name": "Khabarovsk Krai"
+          },
+          "28": {
+            "name": "Amur Oblast"
+          },
+          "29": {
+            "name": "Arkhangelsk Oblast"
+          },
+          "30": {
+            "name": "Astrakhan Oblast"
+          },
+          "31, 131": {
+            "name": "Belgorod Oblast"
+          },
+          "32": {
+            "name": "Bryansk Oblast"
+          },
+          "33, 133": {
+            "name": "Vladimir Oblast"
+          },
+          "34, 134": {
+            "name": "Volgograd Oblast"
+          },
+          "35": {
+            "name": "Vologda Oblast"
+          },
+          "36, 136": {
+            "name": "Voronezh Oblast"
+          },
+          "37": {
+            "name": "Ivanovo Oblast"
+          },
+          "38, 138": {
+            "name": "Irkutsk Oblast"
+          },
+          "39, 91": {
+            "name": "Kaliningrad Oblast",
+            "notes": "Legacy code: Kaliningrad Oblast (additional code)"
+          },
+          "40": {
+            "name": "Kaluga Oblast"
+          },
+          "41": {
+            "name": "Kamchatka Krai"
+          },
+          "42, 142": {
+            "name": "Kemerovo Oblast"
+          },
+          "43": {
+            "name": "Kirov Oblast"
+          },
+          "44": {
+            "name": "Kostroma Oblast"
+          },
+          "45": {
+            "name": "Kurgan Oblast"
+          },
+          "46": {
+            "name": "Kursk Oblast"
+          },
+          "47, 147": {
+            "name": "Leningrad Oblast"
+          },
+          "48": {
+            "name": "Lipetsk Oblast"
+          },
+          "49": {
+            "name": "Magadan Oblast"
+          },
+          "50, 90, 150, 190, 250, 550, 750, 790": {
+            "name": "Moscow Oblast"
+          },
+          "51": {
+            "name": "Murmansk Oblast"
+          },
+          "52, 152, 252": {
+            "name": "Nizhny Novgorod Oblast"
+          },
+          "53": {
+            "name": "Novgorod Oblast"
+          },
+          "54, 154": {
+            "name": "Novosibirsk Oblast"
+          },
+          "55, 155": {
+            "name": "Omsk Oblast"
+          },
+          "56, 156": {
+            "name": "Orenburg Oblast"
+          },
+          "57": {
+            "name": "Oryol Oblast"
+          },
+          "58": {
+            "name": "Penza Oblast"
+          },
+          "59, 159": {
+            "name": "Perm Krai"
+          },
+          "60": {
+            "name": "Pskov Oblast"
+          },
+          "61, 161, 761": {
+            "name": "Rostov Oblast"
+          },
+          "62": {
+            "name": "Ryazan Oblast"
+          },
+          "63, 163, 763": {
+            "name": "Samara Oblast"
+          },
+          "64, 164": {
+            "name": "Saratov Oblast"
+          },
+          "65": {
+            "name": "Sakhalin Oblast"
+          },
+          "66, 96, 166, 196": {
+            "name": "Sverdlovsk Oblast"
+          },
+          "67": {
+            "name": "Smolensk Oblast"
+          },
+          "68": {
+            "name": "Tambov Oblast"
+          },
+          "69": {
+            "name": "Tver Oblast"
+          },
+          "70": {
+            "name": "Tomsk Oblast"
+          },
+          "71": {
+            "name": "Tula Oblast"
+          },
+          "72, 172": {
+            "name": "Tyumen Oblast"
+          },
+          "73, 173": {
+            "name": "Ulyanovsk Oblast"
+          },
+          "74, 174, 774": {
+            "name": "Chelyabinsk Oblast"
+          },
+          "75": {
+            "name": "Zabaykalsky Krai"
+          },
+          "76": {
+            "name": "Yaroslavl Oblast"
+          },
+          "77, 97, 99, 177, 197, 199, 777, 797, 799, 977, 997": {
+            "name": "Moscow"
+          },
+          "78, 98, 178, 198, 778": {
+            "name": "Saint Petersburg"
+          },
+          "79": {
+            "name": "Jewish Autonomous Oblast"
+          },
+          "80, 180": {
+            "name": "Donetsk People's Republic",
+            "notes": "Internationally disputed territory"
+          },
+          "81, 181": {
+            "name": "Luhansk People's Republic",
+            "notes": "Internationally disputed territory"
+          },
+          "82": {
+            "name": "Republic of Crimea",
+            "notes": "Internationally disputed territory"
+          },
+          "83": {
+            "name": "Nenets Autonomous Okrug"
+          },
+          "84, 184": {
+            "name": "Kherson Oblast",
+            "notes": "Internationally disputed territory"
+          },
+          "85, 185": {
+            "name": "Zaporozhye Oblast",
+            "notes": "Internationally disputed territory"
+          },
+          "86, 186": {
+            "name": "Khanty-Mansi Autonomous Okrug"
+          },
+          "87": {
+            "name": "Chukotka Autonomous Okrug"
+          },
+          "89": {
+            "name": "Yamalo-Nenets Autonomous Okrug"
+          },
+          "92": {
+            "name": "Sevastopol",
+            "notes": "Internationally disputed territory"
+          },
+          "94": {
+            "name": "Baikonur and other territories outside Russia overseen by the Ministry of Internal Affairs"
+          }
         }
       },
       {
         "id": "diplomatic",
         "label": "Diplomatic",
-        "description": "Diplomatic plates",
+        "description": "First three digits identify the embassy or organization",
         "plateColor": "#c8102e",
         "textColor": "#ffffff",
         "codes": {
-          "001": { "name": "Great Britain" }
+          "001": {
+            "name": "United Kingdom"
+          },
+          "002": {
+            "name": "Germany"
+          },
+          "003": {
+            "name": "Canada"
+          },
+          "004": {
+            "name": "United States"
+          },
+          "005": {
+            "name": "Japan"
+          },
+          "006": {
+            "name": "Spain"
+          },
+          "007": {
+            "name": "France"
+          },
+          "008": {
+            "name": "Belgium"
+          },
+          "009": {
+            "name": "Greece"
+          },
+          "010": {
+            "name": "Denmark"
+          },
+          "011": {
+            "name": "Italy"
+          },
+          "012": {
+            "name": "Luxembourg"
+          },
+          "013": {
+            "name": "Netherlands"
+          },
+          "014": {
+            "name": "Norway"
+          },
+          "015": {
+            "name": "Turkey"
+          },
+          "016": {
+            "name": "Australia"
+          },
+          "017": {
+            "name": "Austria"
+          },
+          "018": {
+            "name": "Algeria"
+          },
+          "019": {
+            "name": "Egypt"
+          },
+          "020": {
+            "name": "Rwanda"
+          },
+          "021": {
+            "name": "Argentina"
+          },
+          "022": {
+            "name": "Afghanistan"
+          },
+          "023": {
+            "name": "Myanmar"
+          },
+          "024": {
+            "name": "Bolivia"
+          },
+          "025": {
+            "name": "Brazil"
+          },
+          "026": {
+            "name": "Burundi"
+          },
+          "027": {
+            "name": "Ghana"
+          },
+          "028": {
+            "name": "Bangladesh"
+          },
+          "029": {
+            "name": "Guinea"
+          },
+          "030": {
+            "name": "Zambia"
+          },
+          "031": {
+            "name": "Peru"
+          },
+          "032": {
+            "name": "India"
+          },
+          "033": {
+            "name": "Indonesia"
+          },
+          "034": {
+            "name": "Jordan"
+          },
+          "035": {
+            "name": "Iraq"
+          },
+          "036": {
+            "name": "Iran"
+          },
+          "037": {
+            "name": "Ireland"
+          },
+          "038": {
+            "name": "Iceland"
+          },
+          "039": {
+            "name": "Cambodia"
+          },
+          "040": {
+            "name": "Kenya"
+          },
+          "041": {
+            "name": "Cyprus"
+          },
+          "042": {
+            "name": "Congo"
+          },
+          "043": {
+            "name": "Costa Rica"
+          },
+          "044": {
+            "name": "Kuwait"
+          },
+          "045": {
+            "name": "Laos"
+          },
+          "047": {
+            "name": "Lebanon"
+          },
+          "048": {
+            "name": "Libya"
+          },
+          "049": {
+            "name": "Mali"
+          },
+          "050": {
+            "name": "Morocco"
+          },
+          "051": {
+            "name": "Mexico"
+          },
+          "052": {
+            "name": "Nepal"
+          },
+          "053": {
+            "name": "Nigeria"
+          },
+          "054": {
+            "name": "Venezuela"
+          },
+          "055": {
+            "name": "New Zealand"
+          },
+          "056": {
+            "name": "Pakistan"
+          },
+          "057": {
+            "name": "Burkina Faso"
+          },
+          "058": {
+            "name": "Senegal"
+          },
+          "060": {
+            "name": "Somalia"
+          },
+          "061": {
+            "name": "Sudan"
+          },
+          "062": {
+            "name": "Sierra Leone"
+          },
+          "063": {
+            "name": "Thailand"
+          },
+          "064": {
+            "name": "Tanzania"
+          },
+          "065": {
+            "name": "Tunisia"
+          },
+          "066": {
+            "name": "Uganda"
+          },
+          "067": {
+            "name": "Uruguay"
+          },
+          "068": {
+            "name": "Philippines"
+          },
+          "069": {
+            "name": "Finland"
+          },
+          "070": {
+            "name": "Sri Lanka"
+          },
+          "071": {
+            "name": "Chad"
+          },
+          "072": {
+            "name": "Switzerland"
+          },
+          "073": {
+            "name": "Sweden"
+          },
+          "074": {
+            "name": "Ecuador"
+          },
+          "075": {
+            "name": "Ethiopia"
+          },
+          "076": {
+            "name": "Angola"
+          },
+          "077": {
+            "name": "Democratic Republic of the Congo"
+          },
+          "078": {
+            "name": "Colombia"
+          },
+          "079": {
+            "name": "Cameroon"
+          },
+          "080": {
+            "name": "Guinea-Bissau"
+          },
+          "081": {
+            "name": "Portugal"
+          },
+          "082": {
+            "name": "Bulgaria"
+          },
+          "083": {
+            "name": "Hungary"
+          },
+          "086": {
+            "name": "Poland"
+          },
+          "087": {
+            "name": "North Korea"
+          },
+          "088": {
+            "name": "Cuba"
+          },
+          "089": {
+            "name": "Mongolia"
+          },
+          "090": {
+            "name": "China"
+          },
+          "091": {
+            "name": "Romania"
+          },
+          "093": {
+            "name": "Serbia"
+          },
+          "094": {
+            "name": "Benin"
+          },
+          "095": {
+            "name": "Gabon"
+          },
+          "096": {
+            "name": "Guyana"
+          },
+          "097": {
+            "name": "Mauritania"
+          },
+          "098": {
+            "name": "Madagascar"
+          },
+          "099": {
+            "name": "Malaysia"
+          },
+          "100": {
+            "name": "Niger"
+          },
+          "101": {
+            "name": "Singapore"
+          },
+          "102": {
+            "name": "Togo"
+          },
+          "103": {
+            "name": "Central African Republic"
+          },
+          "104": {
+            "name": "Jamaica"
+          },
+          "105": {
+            "name": "Yemen"
+          },
+          "107": {
+            "name": "Palestine"
+          },
+          "108": {
+            "name": "Nicaragua"
+          },
+          "109": {
+            "name": "Mozambique"
+          },
+          "110": {
+            "name": "Equatorial Guinea"
+          },
+          "111": {
+            "name": "Sovereign Military Order of Malta"
+          },
+          "112": {
+            "name": "Malta"
+          },
+          "113": {
+            "name": "Cape Verde"
+          },
+          "115": {
+            "name": "Zimbabwe"
+          },
+          "116": {
+            "name": "United Arab Emirates"
+          },
+          "117": {
+            "name": "Ivory Coast"
+          },
+          "118": {
+            "name": "Namibia"
+          },
+          "120": {
+            "name": "Oman"
+          },
+          "121": {
+            "name": "Qatar"
+          },
+          "124": {
+            "name": "South Korea"
+          },
+          "125": {
+            "name": "Chile"
+          },
+          "126": {
+            "name": "Panama"
+          },
+          "127": {
+            "name": "Israel"
+          },
+          "128": {
+            "name": "North Macedonia"
+          },
+          "129": {
+            "name": "Albania"
+          },
+          "131": {
+            "name": "Vatican City"
+          },
+          "132": {
+            "name": "Lithuania"
+          },
+          "133": {
+            "name": "Syria"
+          },
+          "134": {
+            "name": "Estonia"
+          },
+          "135": {
+            "name": "Latvia"
+          },
+          "136": {
+            "name": "Bahrain"
+          },
+          "137": {
+            "name": "South Africa"
+          },
+          "138": {
+            "name": "Armenia"
+          },
+          "140": {
+            "name": "Saudi Arabia"
+          },
+          "141": {
+            "name": "Slovenia"
+          },
+          "142": {
+            "name": "Uzbekistan"
+          },
+          "143": {
+            "name": "Kyrgyzstan"
+          },
+          "144": {
+            "name": "Croatia"
+          },
+          "145": {
+            "name": "Azerbaijan"
+          },
+          "146": {
+            "name": "Ukraine"
+          },
+          "147": {
+            "name": "Moldova"
+          },
+          "148": {
+            "name": "Czech Republic"
+          },
+          "149": {
+            "name": "Slovakia"
+          },
+          "150": {
+            "name": "Belarus"
+          },
+          "151": {
+            "name": "Tajikistan"
+          },
+          "152": {
+            "name": "Turkmenistan"
+          },
+          "153": {
+            "name": "Kazakhstan"
+          },
+          "154": {
+            "name": "Guatemala"
+          },
+          "155": {
+            "name": "Bosnia and Herzegovina"
+          },
+          "156": {
+            "name": "Eritrea"
+          },
+          "157": {
+            "name": "Paraguay"
+          },
+          "158": {
+            "name": "Georgia"
+          },
+          "159": {
+            "name": "Brunei"
+          },
+          "160": {
+            "name": "Gambia"
+          },
+          "161": {
+            "name": "Vietnam"
+          },
+          "162": {
+            "name": "Mauritius"
+          },
+          "163": {
+            "name": "Dominican Republic"
+          },
+          "164": {
+            "name": "Montenegro"
+          },
+          "165": {
+            "name": "South Ossetia",
+            "notes": "Partially recognized state"
+          },
+          "166": {
+            "name": "Abkhazia",
+            "notes": "Partially recognized state"
+          },
+          "167": {
+            "name": "Djibouti"
+          },
+          "168": {
+            "name": "South Sudan"
+          },
+          "169": {
+            "name": "El Salvador"
+          },
+          "499": {
+            "name": "European Commission"
+          },
+          "500": {
+            "name": "European Bank for Reconstruction and Development"
+          },
+          "503": {
+            "name": "Arab League"
+          },
+          "504": {
+            "name": "International Bank for Reconstruction and Development"
+          },
+          "505": {
+            "name": "International Monetary Fund"
+          },
+          "506": {
+            "name": "International Organization for Migration"
+          },
+          "507": {
+            "name": "International Federation of Red Cross and Red Crescent Societies"
+          },
+          "508": {
+            "name": "International Committee of the Red Cross"
+          },
+          "509": {
+            "name": "International Finance Corporation"
+          },
+          "510": {
+            "name": "UNIDO"
+          },
+          "511": {
+            "name": "United Nations"
+          },
+          "512": {
+            "name": "UNESCO"
+          },
+          "514": {
+            "name": "International Bank for Economic Cooperation"
+          },
+          "515": {
+            "name": "International Investment Bank"
+          },
+          "516": {
+            "name": "Intersputnik"
+          },
+          "517": {
+            "name": "International Centre of Scientific and Technical Information"
+          },
+          "520": {
+            "name": "International Labour Organization"
+          },
+          "522": {
+            "name": "Coordination Centre of the Intergovernmental Commission for Cooperation in Computing Machinery"
+          },
+          "523": {
+            "name": "Executive Committee of the CIS"
+          },
+          "524": {
+            "name": "European Space Agency"
+          },
+          "525": {
+            "name": "Eurasian Patent Organization"
+          },
+          "528": {
+            "name": "Interstate Bank"
+          },
+          "530": {
+            "name": "International Research Institute of Management Problems"
+          },
+          "531": {
+            "name": "Collective Security Treaty Organization (CSTO)"
+          },
+          "532": {
+            "name": "Intergovernmental Statistical Committee of the CIS"
+          },
+          "533": {
+            "name": "Secretariat of the CIS Interparliamentary Assembly"
+          },
+          "534": {
+            "name": "Eurasian Development Bank"
+          },
+          "535": {
+            "name": "Intergovernmental Foundation for Humanitarian Cooperation of the CIS"
+          },
+          "555": {
+            "name": "Eurasian Economic Commission"
+          },
+          "556": {
+            "name": "Council of Europe Program Office in Russia"
+          },
+          "557": {
+            "name": "Antiterrorist Centre of the CIS member states"
+          },
+          "559": {
+            "name": "Joint Institute for Nuclear Research"
+          },
+          "900": {
+            "name": "Honorary consuls and offices headed by them"
+          }
         }
-      },
-      {
-        "id": "black",
-        "label": "Black plates",
-        "description": "Military and special plates",
-        "plateColor": "#000000",
-        "textColor": "#ffffff",
-        "codes": {}
       }
     ]
   }
