@@ -1,15 +1,15 @@
 [
     {
+        "iso": "FR",
+        "name": "France"
+    },
+    {
       "iso": "AZ",
       "name": "Azerbaijan"
     },
     {
       "iso": "BY",
       "name": "Belarus"
-    },
-    {
-      "iso": "FR",
-      "name": "France"
     },
     {
       "iso": "KZ",
