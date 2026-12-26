@@ -24,6 +24,10 @@
       "name": "Russia"
     },
     {
+        "iso": "RO",
+        "name": "Romania"
+    },
+    {
       "iso": "TR",
       "name": "Turkey"
     },

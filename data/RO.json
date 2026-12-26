@@ -1,0 +1,361 @@
+{
+  "country": "Romania",
+  "iso": "RO",
+  "lastReviewed": "2026-12-26",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Romania",
+    "https://globallicenseplates.com/en/countries/romania/special-plates/"
+  ],
+  "categories": [
+    {
+      "id": "regular",
+      "label": "Civilian",
+      "description": "County code first (CJ 24 ABC). Bucharest uses B",
+      "plateColor": "#ffffff",
+      "textColor": "#111111",
+      "codes": {
+        "AB": {
+          "name": "Alba",
+          "notes": "Seat: Alba Iulia"
+        },
+        "AG": {
+          "name": "Argeș",
+          "notes": "Seat: Pitești"
+        },
+        "AR": {
+          "name": "Arad"
+        },
+        "B": {
+          "name": "Bucharest"
+        },
+        "BC": {
+          "name": "Bacău"
+        },
+        "BH": {
+          "name": "Bihor",
+          "notes": "Seat: Oradea"
+        },
+        "BN": {
+          "name": "Bistrița-Năsăud",
+          "notes": "Seat: Bistrița"
+        },
+        "BR": {
+          "name": "Brăila"
+        },
+        "BT": {
+          "name": "Botoșani"
+        },
+        "BV": {
+          "name": "Brașov"
+        },
+        "BZ": {
+          "name": "Buzău"
+        },
+        "CJ": {
+          "name": "Cluj",
+          "notes": "Seat: Cluj-Napoca"
+        },
+        "CL": {
+          "name": "Călărași"
+        },
+        "CS": {
+          "name": "Caraș-Severin",
+          "notes": "Seat: Reșița"
+        },
+        "CT": {
+          "name": "Constanța"
+        },
+        "CV": {
+          "name": "Covasna",
+          "notes": "Seat: Sfântu Gheorghe"
+        },
+        "DB": {
+          "name": "Dâmbovița",
+          "notes": "Seat: Târgoviște"
+        },
+        "DJ": {
+          "name": "Dolj",
+          "notes": "Seat: Craiova"
+        },
+        "GJ": {
+          "name": "Gorj",
+          "notes": "Seat: Târgu Jiu"
+        },
+        "GL": {
+          "name": "Galați"
+        },
+        "GR": {
+          "name": "Giurgiu"
+        },
+        "HD": {
+          "name": "Hunedoara",
+          "notes": "Seat: Deva"
+        },
+        "HR": {
+          "name": "Harghita",
+          "notes": "Seat: Miercurea Ciuc"
+        },
+        "IF": {
+          "name": "Ilfov",
+          "notes": "Seat: Bucharest area (seat Buftea)"
+        },
+        "IL": {
+          "name": "Ialomița",
+          "notes": "Seat: Slobozia"
+        },
+        "IS": {
+          "name": "Iași"
+        },
+        "MH": {
+          "name": "Mehedinți",
+          "notes": "Seat: Drobeta-Turnu Severin"
+        },
+        "MM": {
+          "name": "Maramureș",
+          "notes": "Seat: Baia Mare"
+        },
+        "MS": {
+          "name": "Mureș",
+          "notes": "Seat: Târgu Mureș"
+        },
+        "NT": {
+          "name": "Neamț",
+          "notes": "Seat: Piatra Neamț"
+        },
+        "OT": {
+          "name": "Olt",
+          "notes": "Seat: Slatina"
+        },
+        "PH": {
+          "name": "Prahova",
+          "notes": "Seat: Ploiești"
+        },
+        "SB": {
+          "name": "Sibiu"
+        },
+        "SJ": {
+          "name": "Sălaj",
+          "notes": "Seat: Zalău"
+        },
+        "SM": {
+          "name": "Satu Mare"
+        },
+        "SV": {
+          "name": "Suceava"
+        },
+        "TL": {
+          "name": "Tulcea"
+        },
+        "TM": {
+          "name": "Timiș",
+          "notes": "Seat: Timișoara"
+        },
+        "TR": {
+          "name": "Teleorman",
+          "notes": "Seat: Alexandria"
+        },
+        "VL": {
+          "name": "Vâlcea",
+          "notes": "Seat: Râmnicu Vâlcea"
+        },
+        "VN": {
+          "name": "Vrancea",
+          "notes": "Seat: Focșani"
+        },
+        "VS": {
+          "name": "Vaslui"
+        }
+      }
+    },
+    {
+      "id": "diplomatic",
+      "label": "Diplomatic (partial)",
+      "description": "CD, TC or CO plates followed by six digits: the first three are the country, the last three the rank (101 = ambassador)",
+      "plateColor": "#ffffff",
+      "textColor": "#1b4f9c",
+      "codes": {
+        "101": {
+          "name": "Afghanistan"
+        },
+        "102": {
+          "name": "Albania"
+        },
+        "103": {
+          "name": "Algeria"
+        },
+        "104": {
+          "name": "Argentina"
+        },
+        "105": {
+          "name": "Austria"
+        },
+        "106": {
+          "name": "Belgium"
+        },
+        "107": {
+          "name": "Brazil"
+        },
+        "108": {
+          "name": "Bulgaria"
+        },
+        "109": {
+          "name": "Cambodia"
+        },
+        "110": {
+          "name": "Canada"
+        },
+        "111": {
+          "name": "Czech Republic"
+        },
+        "112": {
+          "name": "Chile"
+        },
+        "113": {
+          "name": "China"
+        },
+        "114": {
+          "name": "Cyprus"
+        },
+        "115": {
+          "name": "Democratic Republic of the Congo"
+        },
+        "116": {
+          "name": "South Korea"
+        },
+        "122": {
+          "name": "Egypt"
+        },
+        "123": {
+          "name": "Switzerland",
+          "notes": "Ambassador's car would be 123 101"
+        },
+        "124": {
+          "name": "Ethiopia"
+        },
+        "125": {
+          "name": "Finland"
+        },
+        "126": {
+          "name": "France"
+        },
+        "127": {
+          "name": "Germany"
+        },
+        "128": {
+          "name": "Greece"
+        },
+        "130": {
+          "name": "India"
+        },
+        "131": {
+          "name": "Indonesia"
+        },
+        "132": {
+          "name": "Jordan"
+        },
+        "134": {
+          "name": "Iran"
+        },
+        "136": {
+          "name": "Italy"
+        },
+        "138": {
+          "name": "Japan"
+        },
+        "141": {
+          "name": "Libya"
+        },
+        "142": {
+          "name": "Malaysia"
+        },
+        "146": {
+          "name": "Moldova"
+        },
+        "150": {
+          "name": "Netherlands"
+        },
+        "152": {
+          "name": "Pakistan"
+        },
+        "154": {
+          "name": "Poland"
+        },
+        "155": {
+          "name": "Portugal"
+        },
+        "156": {
+          "name": "Russia"
+        },
+        "157, 211": {
+          "name": "United States"
+        },
+        "159": {
+          "name": "Syria"
+        },
+        "165": {
+          "name": "Tunisia"
+        },
+        "166": {
+          "name": "Turkey"
+        },
+        "167": {
+          "name": "Ukraine"
+        },
+        "168, 233": {
+          "name": "Hungary"
+        },
+        "170": {
+          "name": "Venezuela"
+        },
+        "183": {
+          "name": "United Nations"
+        },
+        "188, 222": {
+          "name": "Armenia"
+        },
+        "189": {
+          "name": "Belarus"
+        },
+        "191": {
+          "name": "Peru"
+        },
+        "193": {
+          "name": "Qatar"
+        },
+        "205": {
+          "name": "Croatia"
+        },
+        "206": {
+          "name": "Azerbaijan"
+        },
+        "207": {
+          "name": "United Kingdom"
+        },
+        "210": {
+          "name": "Saudi Arabia"
+        },
+        "216": {
+          "name": "Georgia"
+        },
+        "217": {
+          "name": "United Arab Emirates"
+        },
+        "220": {
+          "name": "Kuwait"
+        },
+        "223": {
+          "name": "Slovenia"
+        },
+        "226": {
+          "name": "Turkmenistan"
+        },
+        "231": {
+          "name": "Burundi"
+        },
+        "234": {
+          "name": "Estonia"
+        }
+      }
+    }
+  ]
+}
